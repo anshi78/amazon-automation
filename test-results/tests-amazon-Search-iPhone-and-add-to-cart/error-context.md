@@ -1,0 +1,1968 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: tests\amazon.spec.js >> Search iPhone and add to cart
+- Location: tests\amazon.spec.js:75:1
+
+# Error details
+
+```
+Test timeout of 90000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - navigation "Shortcuts menu" [ref=e3]:
+    - heading "Skip to" [level=2] [ref=e4]
+    - list "Skip to" [ref=e5]:
+      - listitem [ref=e6]:
+        - link "main content" [ref=e7] [cursor=pointer]:
+          - /url: "#skippedLink"
+          - text: Main content
+      - listitem [ref=e8]:
+        - link "Results" [ref=e9] [cursor=pointer]:
+          - /url: .s-asin a:has(h2)
+    - separator [ref=e10]
+    - heading "Keyboard shortcuts" [level=2] [ref=e11]
+    - list "Keyboard shortcuts" [ref=e12]:
+      - listitem [ref=e13]:
+        - link "Search, alt, forward slash" [ref=e14] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e15]:
+            - generic [ref=e16]: Search
+            - generic [ref=e17]:
+              - generic [ref=e18]: alt
+              - generic [ref=e19]: +
+              - generic [ref=e20]: /
+      - listitem [ref=e21]:
+        - link "Cart, shift, alt, c" [ref=e22] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e23]:
+            - generic [ref=e24]: Cart
+            - generic [ref=e25]:
+              - generic [ref=e26]: shift
+              - generic [ref=e27]: +
+              - generic [ref=e28]: alt
+              - generic [ref=e29]: +
+              - generic [ref=e30]: C
+      - listitem [ref=e31]:
+        - link "Home, shift, alt, h" [ref=e32] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e33]:
+            - generic [ref=e34]: Home
+            - generic [ref=e35]:
+              - generic [ref=e36]: shift
+              - generic [ref=e37]: +
+              - generic [ref=e38]: alt
+              - generic [ref=e39]: +
+              - generic [ref=e40]: H
+      - listitem [ref=e41]:
+        - link "Your orders, shift, alt, o" [ref=e42] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e43]:
+            - generic [ref=e44]: Orders
+            - generic [ref=e45]:
+              - generic [ref=e46]: shift
+              - generic [ref=e47]: +
+              - generic [ref=e48]: alt
+              - generic [ref=e49]: +
+              - generic [ref=e50]: O
+      - listitem [ref=e51]:
+        - button "Show/hide shortcuts, shift, alt, z" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: Show/Hide shortcuts
+            - generic [ref=e55]:
+              - generic [ref=e56]: shift
+              - generic [ref=e57]: +
+              - generic [ref=e58]: alt
+              - generic [ref=e59]: +
+              - generic [ref=e60]: Z
+    - generic [ref=e66]: To move between items, use your keyboard's up or down arrows.
+  - banner [ref=e67]:
+    - navigation "Primary" [ref=e68]:
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - link "Amazon.in" [ref=e72] [cursor=pointer]:
+            - /url: /ref=nav_logo
+            - generic: .in
+          - button "Delivering to Mumbai 400001 Update location" [ref=e75] [cursor=pointer]:
+            - generic [ref=e77]:
+              - generic [ref=e78]: Delivering to Mumbai 400001
+              - generic [ref=e79]: Update location
+        - search [ref=e82]:
+          - generic [ref=e85]:
+            - generic [ref=e87]: All
+            - combobox "Select the department you want to search in" [ref=e89] [cursor=pointer]:
+              - option "All Categories" [selected]
+              - option "Alexa Skills"
+              - option "Amazon Devices"
+              - option "Amazon Fashion"
+              - option "Amazon Fresh"
+              - option "Amazon Fresh Meat"
+              - option "Amazon Pharmacy"
+              - option "Appliances"
+              - option "Apps & Games"
+              - option "Audible Audiobooks"
+              - option "Baby"
+              - option "Beauty"
+              - option "Books"
+              - option "Car & Motorbike"
+              - option "Clothing & Accessories"
+              - option "Collectibles"
+              - option "Computers & Accessories"
+              - option "Deals"
+              - option "Electronics"
+              - option "Furniture"
+              - option "Garden & Outdoors"
+              - option "Gift Cards"
+              - option "Grocery & Gourmet Foods"
+              - option "Health & Personal Care"
+              - option "Home & Kitchen"
+              - option "Industrial & Scientific"
+              - option "Jewellery"
+              - option "Kindle Store"
+              - option "Luggage & Bags"
+              - option "Luxury Beauty"
+              - option "Movies & TV Shows"
+              - option "MP3 Music"
+              - option "Music"
+              - option "Musical Instruments"
+              - option "Office Products"
+              - option "Pet Supplies"
+              - option "Prime Video"
+              - option "Shoes & Handbags"
+              - option "Software"
+              - option "Sports, Fitness & Outdoors"
+              - option "Subscribe & Save"
+              - option "Tools & Home Improvement"
+              - option "Toys & Games"
+              - option "Under ₹500"
+              - option "Video Games"
+              - option "Watches"
+          - searchbox "Search Amazon.in" [ref=e92]: iPhone
+          - generic "Go" [ref=e95] [cursor=pointer]:
+            - button "Go" [ref=e96]
+        - generic [ref=e98]:
+          - generic [ref=e99]:
+            - link "Choose a language for shopping in Amazon India. The current selection is English (EN)." [ref=e100] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang
+              - generic [ref=e103]:
+                - img "India" [ref=e104]
+                - generic [ref=e105]: EN
+            - button "Expand to Change Language or Country" [ref=e106] [cursor=pointer]
+          - generic [ref=e107]:
+            - link "Hello, sign in Account & Lists" [ref=e108] [cursor=pointer]:
+              - /url: https://www.amazon.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fs%3Fk%3DiPhone%26ref%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - generic [ref=e110]: Hello, sign in
+              - generic [ref=e111]: Account & Lists
+            - button "Expand Account and Lists" [ref=e112] [cursor=pointer]
+          - link "Returns & Orders" [ref=e113] [cursor=pointer]:
+            - /url: /gp/css/order-history?ref_=nav_orders_first
+            - generic [ref=e114]: Returns
+            - generic [ref=e115]: "& Orders"
+          - link "0 items in cart" [ref=e116] [cursor=pointer]:
+            - /url: /gp/cart/view.html?ref_=nav_cart
+            - generic [ref=e118]: "0"
+            - generic [ref=e121]: Cart
+      - generic [ref=e122]:
+        - button "Open All Categories Menu" [ref=e124] [cursor=pointer]:
+          - generic [ref=e126]: All
+        - list [ref=e130]:
+          - listitem [ref=e131]:
+            - generic [ref=e132]:
+              - link "Fresh" [ref=e133] [cursor=pointer]:
+                - /url: /fresh?ref_=nav_cs_grocery
+              - button "Fresh Details" [ref=e134] [cursor=pointer]
+          - listitem [ref=e135]:
+            - link "MX Player" [ref=e137] [cursor=pointer]:
+              - /url: /minitv?ref_=nav_avod_desktop_topnav
+          - listitem [ref=e138]:
+            - link "Sell" [ref=e140] [cursor=pointer]:
+              - /url: /b/32702023031?node=32702023031&ld=AZINSOANavDesktop_T3&ref_=nav_cs_sell_T3
+          - listitem [ref=e141]:
+            - link "Bestsellers" [ref=e143] [cursor=pointer]:
+              - /url: /gp/bestsellers/?ref_=nav_cs_bestsellers
+          - listitem [ref=e144]:
+            - link "Mobiles" [ref=e146] [cursor=pointer]:
+              - /url: /mobile-phones/b/?ie=UTF8&node=1389401031&ref_=nav_cs_mobiles
+          - listitem [ref=e147]:
+            - link "Today's Deals" [ref=e149] [cursor=pointer]:
+              - /url: /deals?ref_=nav_cs_gb
+          - listitem [ref=e150]:
+            - link "Customer Service" [ref=e152] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=nav_cs_help
+          - listitem [ref=e153]:
+            - link "New Releases" [ref=e155] [cursor=pointer]:
+              - /url: /gp/new-releases/?ref_=nav_cs_newreleases
+          - listitem [ref=e156]:
+            - generic [ref=e157]:
+              - link "Prime" [ref=e158] [cursor=pointer]:
+                - /url: /prime?ref_=nav_cs_primelink_nonmember
+              - button "Prime Details" [ref=e159] [cursor=pointer]
+          - listitem [ref=e160]:
+            - link "Amazon Pay" [ref=e162] [cursor=pointer]:
+              - /url: /gp/sva/dashboard?ref_=nav_cs_apay
+          - listitem [ref=e163]:
+            - link "Electronics" [ref=e165] [cursor=pointer]:
+              - /url: /electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics
+          - listitem [ref=e166]:
+            - link "Fashion" [ref=e168] [cursor=pointer]:
+              - /url: /gp/browse.html?node=6648217031&ref_=nav_cs_fashion
+          - listitem [ref=e169]:
+            - link "Home & Kitchen" [ref=e171] [cursor=pointer]:
+              - /url: /Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=nav_cs_home
+          - listitem [ref=e172]:
+            - link "Computers" [ref=e174] [cursor=pointer]:
+              - /url: /computers-and-accessories/b/?ie=UTF8&node=976392031&ref_=nav_cs_pc
+          - listitem [ref=e175]:
+            - link "Books" [ref=e177] [cursor=pointer]:
+              - /url: /Books/b/?ie=UTF8&node=976389031&ref_=nav_cs_books
+          - listitem [ref=e178]:
+            - link "Toys & Games" [ref=e180] [cursor=pointer]:
+              - /url: /Toys-Games/b/?ie=UTF8&node=1350380031&ref_=nav_cs_toys
+          - listitem [ref=e181]:
+            - link "Gift Cards" [ref=e183] [cursor=pointer]:
+              - /url: /gift-card-store/b/?ie=UTF8&node=3704982031&ref_=nav_cs_gc
+          - listitem [ref=e184]:
+            - link "Beauty & Personal Care" [ref=e186] [cursor=pointer]:
+              - /url: /beauty/b/?ie=UTF8&node=1355016031&ref_=nav_cs_beauty
+          - listitem [ref=e187]:
+            - link "Car & Motorbike" [ref=e189] [cursor=pointer]:
+              - /url: /Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive
+          - listitem [ref=e190]:
+            - link "Home Improvement" [ref=e192] [cursor=pointer]:
+              - /url: /Home-Improvement/b/?ie=UTF8&node=4286640031&ref_=nav_cs_hi
+          - listitem [ref=e193]:
+            - link "Custom Products" [ref=e195] [cursor=pointer]:
+              - /url: /Amazon-Custom/b/?ie=UTF8&node=32615889031&ref_=nav_cs_custom
+          - listitem [ref=e196]:
+            - link "Sports, Fitness & Outdoors" [ref=e198] [cursor=pointer]:
+              - /url: /Sports/b/?ie=UTF8&node=1984443031&ref_=nav_cs_sports
+          - listitem [ref=e199]:
+            - link "Health, Household & Personal Care" [ref=e201] [cursor=pointer]:
+              - /url: /health-and-personal-care/b/?ie=UTF8&node=1350384031&ref_=nav_cs_hpc
+          - listitem [ref=e202]:
+            - link "Grocery & Gourmet Foods" [ref=e204] [cursor=pointer]:
+              - /url: /Gourmet-Specialty-Foods/b/?ie=UTF8&node=2454178031&ref_=nav_cs_grocery
+          - listitem [ref=e205]:
+            - link "Pet Supplies" [ref=e207] [cursor=pointer]:
+              - /url: /Pet-Supplies/b/?ie=UTF8&node=2454181031&ref_=nav_cs_pets
+          - listitem [ref=e208]:
+            - link "Baby" [ref=e210] [cursor=pointer]:
+              - /url: /Baby/b/?ie=UTF8&node=1571274031&ref_=nav_cs_baby
+          - listitem [ref=e211]:
+            - link "Video Games" [ref=e213] [cursor=pointer]:
+              - /url: /video-games/b/?ie=UTF8&node=976460031&ref_=nav_cs_video_games
+          - listitem [ref=e214]:
+            - link "AmazonBasics" [ref=e216] [cursor=pointer]:
+              - /url: /b/?node=6637738031&ref_=nav_cs_amazonbasics
+          - listitem [ref=e217]:
+            - link "Audible" [ref=e219] [cursor=pointer]:
+              - /url: /Audible-Books-and-Originals/b/?ie=UTF8&node=17941593031&ref_=nav_cs_audible
+          - listitem [ref=e220]:
+            - link "Subscribe & Save" [ref=e222] [cursor=pointer]:
+              - /url: /auto-deliveries/landing?ref_=nav_cs_sns
+          - listitem [ref=e223]:
+            - link "Kindle eBooks" [ref=e225] [cursor=pointer]:
+              - /url: /Kindle-eBooks/b/?ie=UTF8&node=1634753031&ref_=nav_cs_kindle_books
+          - listitem [ref=e226]:
+            - link "Flights" [ref=e228] [cursor=pointer]:
+              - /url: /flights?ref_=nav_cs_apay_desktop_topnav_flights
+      - dialog [ref=e231]
+  - generic [ref=e233]:
+    - 'heading "1-16 of over 60,000 results for \"iPhone\" Sort by: Featured" [level=1] [ref=e236]':
+      - generic [ref=e237]:
+        - heading "1-16 of over 60,000 results for \"iPhone\"" [level=2] [ref=e242]
+        - generic [ref=e247]:
+          - generic [ref=e248]: "Sort by:"
+          - combobox "Sort by:" [ref=e249]:
+            - option "Featured" [selected]
+            - 'option "Price: Low to High"'
+            - 'option "Price: High to Low"'
+            - option "Avg. Customer Review"
+            - option "Newest Arrivals"
+            - option "Best Sellers"
+          - generic [ref=e252] [cursor=pointer]: Sort by:Featured
+    - generic [ref=e254]:
+      - generic [ref=e256]:
+        - generic [ref=e258]:
+          - generic [ref=e262]:
+            - link "Sponsored ad from Apple. \"Life is easier on iPhone.\" Shop Apple." [ref=e263] [cursor=pointer]:
+              - /url: https://aax-eu-zaz.amazon.in/x/c/JM4aHkXG0UEDnQiG9cZrroAAAAGd0Jsg_AoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICD_R7zh/clv1c_ek-IBYHXasbWHrcx-lUI_USO8NBJY9xxKfPgdI2P1B1Yn9XAcVpw1ttJQesmkiGIPmjSUu3OuAvON3S57yJmDc0EZ_8dsgDgvUKsTyBdvkgmTQlKO6QVNBw1Zvl59kKRlzW45X3yat54gWnrLp5VmhTVnPXclFDyIkSn3_ZryIACSYMtvrK7D0TOLOpG15NH_mClr7tuK3f4dGSk9U7CSE9Qt109LuQ8s7YuYntvH8nZudi9OtbC4yxzPqXyx8bZXUsLjOzfVtRPwz1btInEjNeBBSTTtI_-gwvGsKMrh2Cu9NBLxvsb3X_dB4TBlDeQDJ8CHHKKLXfpmS_peMI9CaCJ2oTInJoY-_mjIItQKIOGYYKBiZKIIitaWceIs8IvrLeVnEjunBtjZCnqJrbqYuODoScpL-RlKtzTYnXvtdAODzNlTSAq7g4QM-LAVXK9HZ70p8JcC_TMe70dh8Fc5w_mrUhUuO7x3dAcd34MMgpfS6z1rFnPUEU-IxnKAACSf89ceyD5TZCD2P_oCK_w7pR9h20uznWcqDuKRhPD4u8KhNqYn48WmqDrLKLhGIPNwtcMKNWYEQm3gqZnj5uOXy7bI2R9r91_Mxrouwza3wlvwY14aYD8hOxVWvd4chdV2D3RP6E6pjMoJth1ZRo1pSer9VAxr8-qSjZipFo4wiO1FYTp7-1RPM3psFWSNH_3pofogO-bLUArBgTN7ttUFuM82qirJ84AJL1FiJ3x2QGz_ZyKIzhI4VA58_VEGFvXC1pqvBxttT1w7z47In2P5hPb4K41FgdJXmSx3taL2t0n1hwNODZU-k6-SHfaA1rutnNPnIWYfK3ce9VsdkZIdwifa_ZUOZZG7qHTBDukSZ-R4EcUBKqqAfwgYyrGDt1CU3Xa6Dh-Ir1-37fX8LAWVPJjufZ8YwvbEYGWeckeWVZtZN-2zYgMnPq57SclaDeik0LbSDN22raRU_Zr5ZH5ZnzqWUW0jc-KDv7fcVI6B2OYF9sMG20HSF7Le-Ermt1yYksguKU8XoKVCe4Rp8zB0u_b4wSZtFRPQv72r-9b5QlghK-q1Zlo3dllocrcN_B6K-cj4uCxN-2Bbi9sEJfZDn24a9KC-I1g6Gf9YLsBR6AaD1_JXWe6PNRY8Vz6Cju-aNXVmhmBRiLzdOq41G3ONv8lCNpfcVzkevxBz8CDYH2giffwrZUE6pJzDR7hNhNX4OlA8VV3JgNejXRyF2FCtOh1mVhO3GLcHCIyCnD3PSqaRvDA6h-f0hWGInuOglFaOctEdwoRdpvR4T9dFtzzk6vMZhZTop_IASWXDGxnG4ejBQQYgikXQ03tmdBxcNMNHBwLyz6d0pCSmzg2DYvjOfjDWQDmTJuLT32Y6Fdzevq1qCH_k9M_rMeA_3s-xdMqywNEwoRZMa8P8bO4FyMrW1tUqjVzc8EnZWnus7If2GwSc_PUrqunjm-KiVFHssTsIMWTj-tf2H9LGWE8aV-24pgaVvJHB3HOEccVNuTEEE1zac7K4eZdMUdB2UI7ld55-twQkb8HkVE6Z-Un39oLgzmiGvn8IvlTzHngPj_dfqpHjk_z47SQvht-Mn9B7_SlmRDg4v9Rd5yK2O52j6zsaBhdc4O7zKZCccwW_wXPqOcj8Qlj6tfmxw/https://www.amazon.in/stores/page/4F1CFFDA-292D-4D74-B9FA-53C8A5778F28/?_encoding=UTF8&store_ref=SB_A06672112EED9OIE17Z4M-A03272532RL5RKRJHZ2Q3&pd_rd_plhdr=t&aaxitk=8945ac02a4b3efa6b1dd8e87203b693c&hsa_cr_id=1681504330102&lp_query=iPhone&lp_slot=auto-sparkle-hsa-tetris&aref=YRpI0bKkZ4&ref_=sbx_be_s_sparkle_lsscd_bkgd&pd_rd_w=QHC6y&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=GK7KWZ87J6B5S9XT0VJP&pd_rd_wg=LVi2x&pd_rd_r=98735229-9cdb-4ac9-8d04-cf43ab039107
+            - generic:
+              - generic:
+                - link "Apple" [ref=e264] [cursor=pointer]:
+                  - /url: https://aax-eu-zaz.amazon.in/x/c/JM4aHkXG0UEDnQiG9cZrroAAAAGd0Jsg_AoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICD_R7zh/clv1c_ek-IBYHXasbWHrcx-lUI_USO8NBJY9xxKfPgdI2P1B1Yn9XAcVpw1ttJQesmkiGIPmjSUu3OuAvON3S57yJmDc0EZ_8dsgDgvUKsTyBdvkgmTQlKO6QVNBw1Zvl59kKRlzW45X3yat54gWnrLp5VmhTVnPXclFDyIkSn3_ZryIACSYMtvrK7D0TOLOpG15NH_mClr7tuK3f4dGSk9U7CSE9Qt109LuQ8s7YuYntvH8nZudi9OtbC4yxzPqXyx8bZXUsLjOzfVtRPwz1btInEjNeBBSTTtI_-gwvGsKMrh2Cu9NBLxvsb3X_dB4TBlDeQDJ8CHHKKLXfpmS_peMI9CaCJ2oTInJoY-_mjIItQKIOGYYKBiZKIIitaWceIs8IvrLeVnEjunBtjZCnqJrbqYuODoScpL-RlKtzTYnXvtdAODzNlTSAq7g4QM-LAVXK9HZ70p8JcC_TMe70dh8Fc5w_mrUhUuO7x3dAcd34MMgpfS6z1rFnPUEU-IxnKAACSf89ceyD5TZCD2P_oCK_w7pR9h20uznWcqDuKRhPD4u8KhNqYn48WmqDrLKLhGIPNwtcMKNWYEQm3gqZnj5uOXy7bI2R9r91_Mxrouwza3wlvwY14aYD8hOxVWvd4chdV2D3RP6E6pjMoJth1ZRo1pSer9VAxr8-qSjZipFo4wiO1FYTp7-1RPM3psFWSNH_3pofogO-bLUArBgTN7ttUFuM82qirJ84AJL1FiJ3x2QGz_ZyKIzhI4VA58_VEGFvXC1pqvBxttT1w7z47In2P5hPb4K41FgdJXmSx3taL2t0n1hwNODZU-k6-SHfaA1rutnNPnIWYfK3ce9VsdkZIdwifa_ZUOZZG7qHTBDukSZ-R4EcUBKqqAfwgYyrGDt1CU3Xa6Dh-Ir1-37fX8LAWVPJjufZ8YwvbEYGWeckeWVZtZN-2zYgMnPq57SclaDeik0LbSDN22raRU_Zr5ZH5ZnzqWUW0jc-KDv7fcVI6B2OYF9sMG20HSF7Le-Ermt1yYksguKU8XoKVCe4Rp8zB0u_b4wSZtFRPQv72r-9b5QlghK-q1Zlo3dllocrcN_B6K-cj4uCxN-2Bbi9sEJfZDn24a9KC-I1g6Gf9YLsBR6AaD1_JXWe6PNRY8Vz6Cju-aNXVmhmBRiLzdOq41G3ONv8lCNpfcVzkevxBz8CDYH2giffwrZUE6pJzDR7hNhNX4OlA8VV3JgNejXRyF2FCtOh1mVhO3GLcHCIyCnD3PSqaRvDA6h-f0hWGInuOglFaOctEdwoRdpvR4T9dFtzzk6vMZhZTop_IASWXDGxnG4ejBQQYgikXQ03tmdBxcNMNHBwLyz6d0pCSmzg2DYvjOfjDWQDmTJuLT32Y6Fdzevq1qCH_k9M_rMeA_3s-xdMqywNEwoRZMa8P8bO4FyMrW1tUqjVzc8EnZWnus7If2GwSc_PUrqunjm-KiVFHssTsIMWTj-tf2H9LGWE8aV-24pgaVvJHB3HOEccVNuTEEE1zac7K4eZdMUdB2UI7ld55-twQkb8HkVE6Z-Un39oLgzmiGvn8IvlTzHngPj_dfqpHjk_z47SQvht-Mn9B7_SlmRDg4v9Rd5yK2O52j6zsaBhdc4O7zKZCccwW_wXPqOcj8Qlj6tfmxw/https://www.amazon.in/stores/page/4F1CFFDA-292D-4D74-B9FA-53C8A5778F28/?_encoding=UTF8&store_ref=SB_A06672112EED9OIE17Z4M-A03272532RL5RKRJHZ2Q3&pd_rd_plhdr=t&aaxitk=8945ac02a4b3efa6b1dd8e87203b693c&hsa_cr_id=1681504330102&lp_query=iPhone&lp_slot=auto-sparkle-hsa-tetris&aref=YRpI0bKkZ4&ref_=sbx_be_s_sparkle_lsscd_ls&pd_rd_w=QHC6y&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=GK7KWZ87J6B5S9XT0VJP&pd_rd_wg=LVi2x&pd_rd_r=98735229-9cdb-4ac9-8d04-cf43ab039107
+                  - img "Apple" [ref=e266]
+                - generic:
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JM4aHkXG0UEDnQiG9cZrroAAAAGd0Jsg_AoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICD_R7zh/clv1c_ek-IBYHXasbWHrcx-lUI_USO8NBJY9xxKfPgdI2P1B1Yn9XAcVpw1ttJQesmkiGIPmjSUu3OuAvON3S57yJmDc0EZ_8dsgDgvUKsTyBdvkgmTQlKO6QVNBw1Zvl59kKRlzW45X3yat54gWnrLp5VmhTVnPXclFDyIkSn3_ZryIACSYMtvrK7D0TOLOpG15NH_mClr7tuK3f4dGSk9U7CSE9Qt109LuQ8s7YuYntvH8nZudi9OtbC4yxzPqXyx8bZXUsLjOzfVtRPwz1btInEjNeBBSTTtI_-gwvGsKMrh2Cu9NBLxvsb3X_dB4TBlDeQDJ8CHHKKLXfpmS_peMI9CaCJ2oTInJoY-_mjIItQKIOGYYKBiZKIIitaWceIs8IvrLeVnEjunBtjZCnqJrbqYuODoScpL-RlKtzTYnXvtdAODzNlTSAq7g4QM-LAVXK9HZ70p8JcC_TMe70dh8Fc5w_mrUhUuO7x3dAcd34MMgpfS6z1rFnPUEU-IxnKAACSf89ceyD5TZCD2P_oCK_w7pR9h20uznWcqDuKRhPD4u8KhNqYn48WmqDrLKLhGIPNwtcMKNWYEQm3gqZnj5uOXy7bI2R9r91_Mxrouwza3wlvwY14aYD8hOxVWvd4chdV2D3RP6E6pjMoJth1ZRo1pSer9VAxr8-qSjZipFo4wiO1FYTp7-1RPM3psFWSNH_3pofogO-bLUArBgTN7ttUFuM82qirJ84AJL1FiJ3x2QGz_ZyKIzhI4VA58_VEGFvXC1pqvBxttT1w7z47In2P5hPb4K41FgdJXmSx3taL2t0n1hwNODZU-k6-SHfaA1rutnNPnIWYfK3ce9VsdkZIdwifa_ZUOZZG7qHTBDukSZ-R4EcUBKqqAfwgYyrGDt1CU3Xa6Dh-Ir1-37fX8LAWVPJjufZ8YwvbEYGWeckeWVZtZN-2zYgMnPq57SclaDeik0LbSDN22raRU_Zr5ZH5ZnzqWUW0jc-KDv7fcVI6B2OYF9sMG20HSF7Le-Ermt1yYksguKU8XoKVCe4Rp8zB0u_b4wSZtFRPQv72r-9b5QlghK-q1Zlo3dllocrcN_B6K-cj4uCxN-2Bbi9sEJfZDn24a9KC-I1g6Gf9YLsBR6AaD1_JXWe6PNRY8Vz6Cju-aNXVmhmBRiLzdOq41G3ONv8lCNpfcVzkevxBz8CDYH2giffwrZUE6pJzDR7hNhNX4OlA8VV3JgNejXRyF2FCtOh1mVhO3GLcHCIyCnD3PSqaRvDA6h-f0hWGInuOglFaOctEdwoRdpvR4T9dFtzzk6vMZhZTop_IASWXDGxnG4ejBQQYgikXQ03tmdBxcNMNHBwLyz6d0pCSmzg2DYvjOfjDWQDmTJuLT32Y6Fdzevq1qCH_k9M_rMeA_3s-xdMqywNEwoRZMa8P8bO4FyMrW1tUqjVzc8EnZWnus7If2GwSc_PUrqunjm-KiVFHssTsIMWTj-tf2H9LGWE8aV-24pgaVvJHB3HOEccVNuTEEE1zac7K4eZdMUdB2UI7ld55-twQkb8HkVE6Z-Un39oLgzmiGvn8IvlTzHngPj_dfqpHjk_z47SQvht-Mn9B7_SlmRDg4v9Rd5yK2O52j6zsaBhdc4O7zKZCccwW_wXPqOcj8Qlj6tfmxw/https://www.amazon.in/stores/page/4F1CFFDA-292D-4D74-B9FA-53C8A5778F28/?_encoding=UTF8&store_ref=SB_A06672112EED9OIE17Z4M-A03272532RL5RKRJHZ2Q3&pd_rd_plhdr=t&aaxitk=8945ac02a4b3efa6b1dd8e87203b693c&hsa_cr_id=1681504330102&lp_query=iPhone&lp_slot=auto-sparkle-hsa-tetris&aref=YRpI0bKkZ4&ref_=sbx_be_s_sparkle_lsscd_ls&pd_rd_w=QHC6y&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=GK7KWZ87J6B5S9XT0VJP&pd_rd_wg=LVi2x&pd_rd_r=98735229-9cdb-4ac9-8d04-cf43ab039107
+                      - link "Apple" [ref=e267] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JM4aHkXG0UEDnQiG9cZrroAAAAGd0Jsg_AoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICD_R7zh/clv1c_ek-IBYHXasbWHrcx-lUI_USO8NBJY9xxKfPgdI2P1B1Yn9XAcVpw1ttJQesmkiGIPmjSUu3OuAvON3S57yJmDc0EZ_8dsgDgvUKsTyBdvkgmTQlKO6QVNBw1Zvl59kKRlzW45X3yat54gWnrLp5VmhTVnPXclFDyIkSn3_ZryIACSYMtvrK7D0TOLOpG15NH_mClr7tuK3f4dGSk9U7CSE9Qt109LuQ8s7YuYntvH8nZudi9OtbC4yxzPqXyx8bZXUsLjOzfVtRPwz1btInEjNeBBSTTtI_-gwvGsKMrh2Cu9NBLxvsb3X_dB4TBlDeQDJ8CHHKKLXfpmS_peMI9CaCJ2oTInJoY-_mjIItQKIOGYYKBiZKIIitaWceIs8IvrLeVnEjunBtjZCnqJrbqYuODoScpL-RlKtzTYnXvtdAODzNlTSAq7g4QM-LAVXK9HZ70p8JcC_TMe70dh8Fc5w_mrUhUuO7x3dAcd34MMgpfS6z1rFnPUEU-IxnKAACSf89ceyD5TZCD2P_oCK_w7pR9h20uznWcqDuKRhPD4u8KhNqYn48WmqDrLKLhGIPNwtcMKNWYEQm3gqZnj5uOXy7bI2R9r91_Mxrouwza3wlvwY14aYD8hOxVWvd4chdV2D3RP6E6pjMoJth1ZRo1pSer9VAxr8-qSjZipFo4wiO1FYTp7-1RPM3psFWSNH_3pofogO-bLUArBgTN7ttUFuM82qirJ84AJL1FiJ3x2QGz_ZyKIzhI4VA58_VEGFvXC1pqvBxttT1w7z47In2P5hPb4K41FgdJXmSx3taL2t0n1hwNODZU-k6-SHfaA1rutnNPnIWYfK3ce9VsdkZIdwifa_ZUOZZG7qHTBDukSZ-R4EcUBKqqAfwgYyrGDt1CU3Xa6Dh-Ir1-37fX8LAWVPJjufZ8YwvbEYGWeckeWVZtZN-2zYgMnPq57SclaDeik0LbSDN22raRU_Zr5ZH5ZnzqWUW0jc-KDv7fcVI6B2OYF9sMG20HSF7Le-Ermt1yYksguKU8XoKVCe4Rp8zB0u_b4wSZtFRPQv72r-9b5QlghK-q1Zlo3dllocrcN_B6K-cj4uCxN-2Bbi9sEJfZDn24a9KC-I1g6Gf9YLsBR6AaD1_JXWe6PNRY8Vz6Cju-aNXVmhmBRiLzdOq41G3ONv8lCNpfcVzkevxBz8CDYH2giffwrZUE6pJzDR7hNhNX4OlA8VV3JgNejXRyF2FCtOh1mVhO3GLcHCIyCnD3PSqaRvDA6h-f0hWGInuOglFaOctEdwoRdpvR4T9dFtzzk6vMZhZTop_IASWXDGxnG4ejBQQYgikXQ03tmdBxcNMNHBwLyz6d0pCSmzg2DYvjOfjDWQDmTJuLT32Y6Fdzevq1qCH_k9M_rMeA_3s-xdMqywNEwoRZMa8P8bO4FyMrW1tUqjVzc8EnZWnus7If2GwSc_PUrqunjm-KiVFHssTsIMWTj-tf2H9LGWE8aV-24pgaVvJHB3HOEccVNuTEEE1zac7K4eZdMUdB2UI7ld55-twQkb8HkVE6Z-Un39oLgzmiGvn8IvlTzHngPj_dfqpHjk_z47SQvht-Mn9B7_SlmRDg4v9Rd5yK2O52j6zsaBhdc4O7zKZCccwW_wXPqOcj8Qlj6tfmxw/https://www.amazon.in/stores/page/4F1CFFDA-292D-4D74-B9FA-53C8A5778F28/?_encoding=UTF8&store_ref=SB_A06672112EED9OIE17Z4M-A03272532RL5RKRJHZ2Q3&pd_rd_plhdr=t&aaxitk=8945ac02a4b3efa6b1dd8e87203b693c&hsa_cr_id=1681504330102&lp_query=iPhone&lp_slot=auto-sparkle-hsa-tetris&aref=YRpI0bKkZ4&ref_=sbx_be_s_sparkle_lsscd_logo&pd_rd_w=QHC6y&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=GK7KWZ87J6B5S9XT0VJP&pd_rd_wg=LVi2x&pd_rd_r=98735229-9cdb-4ac9-8d04-cf43ab039107
+                        - img "Apple" [ref=e269]
+                      - link "Life is easier on iPhone." [ref=e270] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JM4aHkXG0UEDnQiG9cZrroAAAAGd0Jsg_AoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICD_R7zh/clv1c_ek-IBYHXasbWHrcx-lUI_USO8NBJY9xxKfPgdI2P1B1Yn9XAcVpw1ttJQesmkiGIPmjSUu3OuAvON3S57yJmDc0EZ_8dsgDgvUKsTyBdvkgmTQlKO6QVNBw1Zvl59kKRlzW45X3yat54gWnrLp5VmhTVnPXclFDyIkSn3_ZryIACSYMtvrK7D0TOLOpG15NH_mClr7tuK3f4dGSk9U7CSE9Qt109LuQ8s7YuYntvH8nZudi9OtbC4yxzPqXyx8bZXUsLjOzfVtRPwz1btInEjNeBBSTTtI_-gwvGsKMrh2Cu9NBLxvsb3X_dB4TBlDeQDJ8CHHKKLXfpmS_peMI9CaCJ2oTInJoY-_mjIItQKIOGYYKBiZKIIitaWceIs8IvrLeVnEjunBtjZCnqJrbqYuODoScpL-RlKtzTYnXvtdAODzNlTSAq7g4QM-LAVXK9HZ70p8JcC_TMe70dh8Fc5w_mrUhUuO7x3dAcd34MMgpfS6z1rFnPUEU-IxnKAACSf89ceyD5TZCD2P_oCK_w7pR9h20uznWcqDuKRhPD4u8KhNqYn48WmqDrLKLhGIPNwtcMKNWYEQm3gqZnj5uOXy7bI2R9r91_Mxrouwza3wlvwY14aYD8hOxVWvd4chdV2D3RP6E6pjMoJth1ZRo1pSer9VAxr8-qSjZipFo4wiO1FYTp7-1RPM3psFWSNH_3pofogO-bLUArBgTN7ttUFuM82qirJ84AJL1FiJ3x2QGz_ZyKIzhI4VA58_VEGFvXC1pqvBxttT1w7z47In2P5hPb4K41FgdJXmSx3taL2t0n1hwNODZU-k6-SHfaA1rutnNPnIWYfK3ce9VsdkZIdwifa_ZUOZZG7qHTBDukSZ-R4EcUBKqqAfwgYyrGDt1CU3Xa6Dh-Ir1-37fX8LAWVPJjufZ8YwvbEYGWeckeWVZtZN-2zYgMnPq57SclaDeik0LbSDN22raRU_Zr5ZH5ZnzqWUW0jc-KDv7fcVI6B2OYF9sMG20HSF7Le-Ermt1yYksguKU8XoKVCe4Rp8zB0u_b4wSZtFRPQv72r-9b5QlghK-q1Zlo3dllocrcN_B6K-cj4uCxN-2Bbi9sEJfZDn24a9KC-I1g6Gf9YLsBR6AaD1_JXWe6PNRY8Vz6Cju-aNXVmhmBRiLzdOq41G3ONv8lCNpfcVzkevxBz8CDYH2giffwrZUE6pJzDR7hNhNX4OlA8VV3JgNejXRyF2FCtOh1mVhO3GLcHCIyCnD3PSqaRvDA6h-f0hWGInuOglFaOctEdwoRdpvR4T9dFtzzk6vMZhZTop_IASWXDGxnG4ejBQQYgikXQ03tmdBxcNMNHBwLyz6d0pCSmzg2DYvjOfjDWQDmTJuLT32Y6Fdzevq1qCH_k9M_rMeA_3s-xdMqywNEwoRZMa8P8bO4FyMrW1tUqjVzc8EnZWnus7If2GwSc_PUrqunjm-KiVFHssTsIMWTj-tf2H9LGWE8aV-24pgaVvJHB3HOEccVNuTEEE1zac7K4eZdMUdB2UI7ld55-twQkb8HkVE6Z-Un39oLgzmiGvn8IvlTzHngPj_dfqpHjk_z47SQvht-Mn9B7_SlmRDg4v9Rd5yK2O52j6zsaBhdc4O7zKZCccwW_wXPqOcj8Qlj6tfmxw/https://www.amazon.in/stores/page/4F1CFFDA-292D-4D74-B9FA-53C8A5778F28/?_encoding=UTF8&store_ref=SB_A06672112EED9OIE17Z4M-A03272532RL5RKRJHZ2Q3&pd_rd_plhdr=t&aaxitk=8945ac02a4b3efa6b1dd8e87203b693c&hsa_cr_id=1681504330102&lp_query=iPhone&lp_slot=auto-sparkle-hsa-tetris&aref=YRpI0bKkZ4&ref_=sbx_be_s_sparkle_lsscd_hl&pd_rd_w=QHC6y&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=GK7KWZ87J6B5S9XT0VJP&pd_rd_wg=LVi2x&pd_rd_r=98735229-9cdb-4ac9-8d04-cf43ab039107
+                        - generic [ref=e271]:
+                          - generic [ref=e272]: Life is easier on iPhone.
+                          - generic [ref=e273]: Life is easier on iPhone.
+                      - link "Shop Apple" [ref=e274] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JM4aHkXG0UEDnQiG9cZrroAAAAGd0Jsg_AoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICD_R7zh/clv1c_ek-IBYHXasbWHrcx-lUI_USO8NBJY9xxKfPgdI2P1B1Yn9XAcVpw1ttJQesmkiGIPmjSUu3OuAvON3S57yJmDc0EZ_8dsgDgvUKsTyBdvkgmTQlKO6QVNBw1Zvl59kKRlzW45X3yat54gWnrLp5VmhTVnPXclFDyIkSn3_ZryIACSYMtvrK7D0TOLOpG15NH_mClr7tuK3f4dGSk9U7CSE9Qt109LuQ8s7YuYntvH8nZudi9OtbC4yxzPqXyx8bZXUsLjOzfVtRPwz1btInEjNeBBSTTtI_-gwvGsKMrh2Cu9NBLxvsb3X_dB4TBlDeQDJ8CHHKKLXfpmS_peMI9CaCJ2oTInJoY-_mjIItQKIOGYYKBiZKIIitaWceIs8IvrLeVnEjunBtjZCnqJrbqYuODoScpL-RlKtzTYnXvtdAODzNlTSAq7g4QM-LAVXK9HZ70p8JcC_TMe70dh8Fc5w_mrUhUuO7x3dAcd34MMgpfS6z1rFnPUEU-IxnKAACSf89ceyD5TZCD2P_oCK_w7pR9h20uznWcqDuKRhPD4u8KhNqYn48WmqDrLKLhGIPNwtcMKNWYEQm3gqZnj5uOXy7bI2R9r91_Mxrouwza3wlvwY14aYD8hOxVWvd4chdV2D3RP6E6pjMoJth1ZRo1pSer9VAxr8-qSjZipFo4wiO1FYTp7-1RPM3psFWSNH_3pofogO-bLUArBgTN7ttUFuM82qirJ84AJL1FiJ3x2QGz_ZyKIzhI4VA58_VEGFvXC1pqvBxttT1w7z47In2P5hPb4K41FgdJXmSx3taL2t0n1hwNODZU-k6-SHfaA1rutnNPnIWYfK3ce9VsdkZIdwifa_ZUOZZG7qHTBDukSZ-R4EcUBKqqAfwgYyrGDt1CU3Xa6Dh-Ir1-37fX8LAWVPJjufZ8YwvbEYGWeckeWVZtZN-2zYgMnPq57SclaDeik0LbSDN22raRU_Zr5ZH5ZnzqWUW0jc-KDv7fcVI6B2OYF9sMG20HSF7Le-Ermt1yYksguKU8XoKVCe4Rp8zB0u_b4wSZtFRPQv72r-9b5QlghK-q1Zlo3dllocrcN_B6K-cj4uCxN-2Bbi9sEJfZDn24a9KC-I1g6Gf9YLsBR6AaD1_JXWe6PNRY8Vz6Cju-aNXVmhmBRiLzdOq41G3ONv8lCNpfcVzkevxBz8CDYH2giffwrZUE6pJzDR7hNhNX4OlA8VV3JgNejXRyF2FCtOh1mVhO3GLcHCIyCnD3PSqaRvDA6h-f0hWGInuOglFaOctEdwoRdpvR4T9dFtzzk6vMZhZTop_IASWXDGxnG4ejBQQYgikXQ03tmdBxcNMNHBwLyz6d0pCSmzg2DYvjOfjDWQDmTJuLT32Y6Fdzevq1qCH_k9M_rMeA_3s-xdMqywNEwoRZMa8P8bO4FyMrW1tUqjVzc8EnZWnus7If2GwSc_PUrqunjm-KiVFHssTsIMWTj-tf2H9LGWE8aV-24pgaVvJHB3HOEccVNuTEEE1zac7K4eZdMUdB2UI7ld55-twQkb8HkVE6Z-Un39oLgzmiGvn8IvlTzHngPj_dfqpHjk_z47SQvht-Mn9B7_SlmRDg4v9Rd5yK2O52j6zsaBhdc4O7zKZCccwW_wXPqOcj8Qlj6tfmxw/https://www.amazon.in/stores/page/4F1CFFDA-292D-4D74-B9FA-53C8A5778F28/?_encoding=UTF8&store_ref=SB_A06672112EED9OIE17Z4M-A03272532RL5RKRJHZ2Q3&pd_rd_plhdr=t&aaxitk=8945ac02a4b3efa6b1dd8e87203b693c&hsa_cr_id=1681504330102&lp_query=iPhone&lp_slot=auto-sparkle-hsa-tetris&aref=YRpI0bKkZ4&ref_=sbx_be_s_sparkle_lsscd_cta&pd_rd_w=QHC6y&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=GK7KWZ87J6B5S9XT0VJP&pd_rd_wg=LVi2x&pd_rd_r=98735229-9cdb-4ac9-8d04-cf43ab039107
+                        - generic [ref=e277]:
+                          - text: Shop
+                          - generic [ref=e278]:
+                            - text: Apple
+                            - img [ref=e279]
+            - generic [ref=e281]:
+              - link [ref=e282] [cursor=pointer]:
+                - /url: https://aax-eu-zaz.amazon.in/x/c/JM4aHkXG0UEDnQiG9cZrroAAAAGd0Jsg_AoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICD_R7zh/clv1c_ek-IBYHXasbWHrcx-lUI_USO8NBJY9xxKfPgdI2P1B1Yn9XAcVpw1ttJQesmkiGIPmjSUu3OuAvON3S57yJmDc0EZ_8dsgDgvUKsTyBdvkgmTQlKO6QVNBw1Zvl59kKRlzW45X3yat54gWnrLp5VmhTVnPXclFDyIkSn3_ZryIACSYMtvrK7D0TOLOpG15NH_mClr7tuK3f4dGSk9U7CSE9Qt109LuQ8s7YuYntvH8nZudi9OtbC4yxzPqXyx8bZXUsLjOzfVtRPwz1btInEjNeBBSTTtI_-gwvGsKMrh2Cu9NBLxvsb3X_dB4TBlDeQDJ8CHHKKLXfpmS_peMI9CaCJ2oTInJoY-_mjIItQKIOGYYKBiZKIIitaWceIs8IvrLeVnEjunBtjZCnqJrbqYuODoScpL-RlKtzTYnXvtdAODzNlTSAq7g4QM-LAVXK9HZ70p8JcC_TMe70dh8Fc5w_mrUhUuO7x3dAcd34MMgpfS6z1rFnPUEU-IxnKAACSf89ceyD5TZCD2P_oCK_w7pR9h20uznWcqDuKRhPD4u8KhNqYn48WmqDrLKLhGIPNwtcMKNWYEQm3gqZnj5uOXy7bI2R9r91_Mxrouwza3wlvwY14aYD8hOxVWvd4chdV2D3RP6E6pjMoJth1ZRo1pSer9VAxr8-qSjZipFo4wiO1FYTp7-1RPM3psFWSNH_3pofogO-bLUArBgTN7ttUFuM82qirJ84AJL1FiJ3x2QGz_ZyKIzhI4VA58_VEGFvXC1pqvBxttT1w7z47In2P5hPb4K41FgdJXmSx3taL2t0n1hwNODZU-k6-SHfaA1rutnNPnIWYfK3ce9VsdkZIdwifa_ZUOZZG7qHTBDukSZ-R4EcUBKqqAfwgYyrGDt1CU3Xa6Dh-Ir1-37fX8LAWVPJjufZ8YwvbEYGWeckeWVZtZN-2zYgMnPq57SclaDeik0LbSDN22raRU_Zr5ZH5ZnzqWUW0jc-KDv7fcVI6B2OYF9sMG20HSF7Le-Ermt1yYksguKU8XoKVCe4Rp8zB0u_b4wSZtFRPQv72r-9b5QlghK-q1Zlo3dllocrcN_B6K-cj4uCxN-2Bbi9sEJfZDn24a9KC-I1g6Gf9YLsBR6AaD1_JXWe6PNRY8Vz6Cju-aNXVmhmBRiLzdOq41G3ONv8lCNpfcVzkevxBz8CDYH2giffwrZUE6pJzDR7hNhNX4OlA8VV3JgNejXRyF2FCtOh1mVhO3GLcHCIyCnD3PSqaRvDA6h-f0hWGInuOglFaOctEdwoRdpvR4T9dFtzzk6vMZhZTop_IASWXDGxnG4ejBQQYgikXQ03tmdBxcNMNHBwLyz6d0pCSmzg2DYvjOfjDWQDmTJuLT32Y6Fdzevq1qCH_k9M_rMeA_3s-xdMqywNEwoRZMa8P8bO4FyMrW1tUqjVzc8EnZWnus7If2GwSc_PUrqunjm-KiVFHssTsIMWTj-tf2H9LGWE8aV-24pgaVvJHB3HOEccVNuTEEE1zac7K4eZdMUdB2UI7ld55-twQkb8HkVE6Z-Un39oLgzmiGvn8IvlTzHngPj_dfqpHjk_z47SQvht-Mn9B7_SlmRDg4v9Rd5yK2O52j6zsaBhdc4O7zKZCccwW_wXPqOcj8Qlj6tfmxw/https://www.amazon.in/stores/page/4F1CFFDA-292D-4D74-B9FA-53C8A5778F28/?_encoding=UTF8&store_ref=SB_A06672112EED9OIE17Z4M-A03272532RL5RKRJHZ2Q3&pd_rd_plhdr=t&aaxitk=8945ac02a4b3efa6b1dd8e87203b693c&hsa_cr_id=1681504330102&lp_query=iPhone&lp_slot=auto-sparkle-hsa-tetris&aref=YRpI0bKkZ4&ref_=sbx_be_s_sparkle_lsscd_bkgd&pd_rd_w=QHC6y&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=GK7KWZ87J6B5S9XT0VJP&pd_rd_wg=LVi2x&pd_rd_r=98735229-9cdb-4ac9-8d04-cf43ab039107
+              - button "Leave feedback on Sponsored ad" [ref=e286] [cursor=pointer]: Sponsored
+          - generic [ref=e289]:
+            - generic [ref=e292]:
+              - heading "Results" [level=2] [ref=e293]
+              - generic [ref=e294]: Check each product page for other buying options.
+            - generic:
+              - list:
+                - listitem [ref=e295]:
+                  - generic [ref=e301]:
+                    - link [ref=e307] [cursor=pointer]:
+                      - /url: /iPhone-16-Plus-256-Ultrmarine/dp/B0DGJGRDDS/ref=sr_1_1?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-1
+                      - img [ref=e309]
+                    - generic [ref=e312]:
+                      - generic [ref=e313]:
+                        - heading "Apple" [level=2] [ref=e316]
+                        - 'link "iPhone 16 Plus 256 GB: 5G Mobile Phone with Camera Control, A18 Chip and a Big Boost in Battery Life. Works with AirPods; Ultrmarine" [ref=e317] [cursor=pointer]':
+                          - /url: /iPhone-16-Plus-256-Ultrmarine/dp/B0DGJGRDDS/ref=sr_1_1?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-1
+                          - 'heading "iPhone 16 Plus 256 GB: 5G Mobile Phone with Camera Control, A18 Chip and a Big Boost in Battery Life. Works with AirPods; Ultrmarine" [level=2] [ref=e318]'
+                      - generic [ref=e320]:
+                        - text: "4.6"
+                        - button "4.6 out of 5 stars, rating details" [ref=e322] [cursor=pointer]:
+                          - generic [ref=e324]: 4.6 out of 5 stars
+                        - link "799 ratings" [ref=e326] [cursor=pointer]:
+                          - /url: /iPhone-16-Plus-256-Ultrmarine/dp/B0DGJGRDDS/ref=sr_1_1?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-1#customerReviews
+                          - text: (799)
+                      - generic [ref=e329]:
+                        - generic [ref=e330]:
+                          - generic [ref=e332]:
+                            - generic [ref=e333]: Price, product page
+                            - link "₹89,900" [ref=e334] [cursor=pointer]:
+                              - /url: /iPhone-16-Plus-256-Ultrmarine/dp/B0DGJGRDDS/ref=sr_1_1?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-1
+                              - generic [ref=e335]:
+                                - generic [ref=e336]: ₹89,900
+                                - generic [ref=e337]: ₹89,900
+                          - generic [ref=e341]:
+                            - generic [ref=e342]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e343]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e346]:
+                          - generic [ref=e348]: FREE delivery Thu, 30 Apr
+                          - generic [ref=e350]: Or fastest delivery Today
+                          - generic [ref=e352]: Arrives before Mother's Day
+                        - button "Add to cart" [ref=e366] [cursor=pointer]
+                        - group "colours available" [ref=e368]:
+                          - list [ref=e369]:
+                            - generic [ref=e370]:
+                              - listitem:
+                                - link "Ultramarine":
+                                  - /url: /iPhone-16-Plus-256-Ultrmarine/dp/B0DGJGRDDS/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-1
+                            - generic [ref=e373]:
+                              - listitem:
+                                - link "Black":
+                                  - /url: /iPhone-16-Plus-256-Ultrmarine/dp/B0DGHT4K6Q/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-1
+                            - generic [ref=e376]:
+                              - listitem:
+                                - link "Pink":
+                                  - /url: /iPhone-16-Plus-256-Ultrmarine/dp/B0DGJ393NL/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-1
+                            - generic [ref=e379]:
+                              - listitem:
+                                - link "Teal":
+                                  - /url: /iPhone-16-Plus-256-Ultrmarine/dp/B0DGJ8QKSF/ref=cs_sr_dp_4?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-1
+                            - generic [ref=e382]:
+                              - listitem:
+                                - link "White":
+                                  - /url: /iPhone-16-Plus-256-Ultrmarine/dp/B0DGJ8DP1M/ref=cs_sr_dp_5?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-1
+                - listitem [ref=e387]:
+                  - generic [ref=e393]:
+                    - link [ref=e399] [cursor=pointer]:
+                      - /url: /iPhone-Pro-256-Promotion-Breakthrough/dp/B0FQG1LPVF/ref=sr_1_2?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-2
+                      - img [ref=e401]
+                    - generic [ref=e404]:
+                      - generic [ref=e405]:
+                        - heading "Apple" [level=2] [ref=e408]
+                        - 'link "iPhone 17 Pro 256 GB: 15.93 cm (6.3″) Display with Promotion up to 120Hz, A19 Pro Chip, Breakthrough Battery Life, Pro Fusion Camera System with Center Stage Front Camera; Cosmic Orange" [ref=e409] [cursor=pointer]':
+                          - /url: /iPhone-Pro-256-Promotion-Breakthrough/dp/B0FQG1LPVF/ref=sr_1_2?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-2
+                          - 'heading "iPhone 17 Pro 256 GB: 15.93 cm (6.3″) Display with Promotion up to 120Hz, A19 Pro Chip, Breakthrough Battery Life, Pro Fusion Camera System with Center Stage Front Camera; Cosmic Orange" [level=2] [ref=e410]'
+                      - generic [ref=e411]:
+                        - generic [ref=e412]:
+                          - text: "4.4"
+                          - button "4.4 out of 5 stars, rating details" [ref=e414] [cursor=pointer]:
+                            - generic [ref=e416]: 4.4 out of 5 stars
+                          - link "358 ratings" [ref=e418] [cursor=pointer]:
+                            - /url: /iPhone-Pro-256-Promotion-Breakthrough/dp/B0FQG1LPVF/ref=sr_1_2?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-2#customerReviews
+                            - text: (358)
+                        - generic [ref=e419]: 500+ bought in past month
+                      - generic [ref=e422]:
+                        - generic [ref=e423]:
+                          - generic [ref=e425]:
+                            - generic [ref=e426]: Price, product page
+                            - link "₹1,34,900" [ref=e427] [cursor=pointer]:
+                              - /url: /iPhone-Pro-256-Promotion-Breakthrough/dp/B0FQG1LPVF/ref=sr_1_2?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-2
+                              - generic [ref=e428]:
+                                - generic [ref=e429]: ₹1,34,900
+                                - generic [ref=e430]: ₹1,34,900
+                          - generic [ref=e434]:
+                            - generic [ref=e435]: Save extra with No Cost EMI
+                            - generic [ref=e436]: Save extra with No Cost EMI
+                        - generic [ref=e439]:
+                          - generic [ref=e441]: FREE delivery Sat, 2 May
+                          - generic [ref=e443]: Or fastest delivery Today 4 pm - 8 pm
+                          - generic [ref=e445]: Arrives before Mother's Day
+                        - button "Add to cart" [ref=e459] [cursor=pointer]
+                        - group "colours available" [ref=e461]:
+                          - list [ref=e462]:
+                            - generic [ref=e463]:
+                              - listitem:
+                                - link "Cosmic Orange":
+                                  - /url: /iPhone-Pro-256-Promotion-Breakthrough/dp/B0FQG1LPVF/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-2
+                            - generic [ref=e466]:
+                              - listitem:
+                                - link "Deep Blue":
+                                  - /url: /iPhone-Pro-256-Promotion-Breakthrough/dp/B0G6L7PR2C/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-2
+                            - generic [ref=e469]:
+                              - listitem:
+                                - link "Silver":
+                                  - /url: /iPhone-Pro-256-Promotion-Breakthrough/dp/B0G6L7SF9X/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-2
+                - listitem [ref=e474]:
+                  - generic [ref=e480]:
+                    - link [ref=e486] [cursor=pointer]:
+                      - /url: /iPhone-Air-256-GB-Promotion/dp/B0FQFBDQJ1/ref=sr_1_3?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-3
+                      - img [ref=e488]
+                    - generic [ref=e491]:
+                      - generic [ref=e492]:
+                        - heading "Apple" [level=2] [ref=e495]
+                        - 'link "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Space Black" [ref=e496] [cursor=pointer]':
+                          - /url: /iPhone-Air-256-GB-Promotion/dp/B0FQFBDQJ1/ref=sr_1_3?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-3
+                          - 'heading "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Space Black" [level=2] [ref=e497]'
+                      - generic [ref=e498]:
+                        - generic [ref=e499]:
+                          - text: "4.5"
+                          - button "4.5 out of 5 stars, rating details" [ref=e501] [cursor=pointer]:
+                            - generic [ref=e503]: 4.5 out of 5 stars
+                          - link "42 ratings" [ref=e505] [cursor=pointer]:
+                            - /url: /iPhone-Air-256-GB-Promotion/dp/B0FQFBDQJ1/ref=sr_1_3?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-3#customerReviews
+                            - text: (42)
+                        - generic [ref=e506]: 100+ bought in past month
+                      - generic [ref=e509]:
+                        - generic [ref=e510]:
+                          - generic [ref=e512]:
+                            - generic [ref=e513]: Price, product page
+                            - 'link "₹1,01,190 M.R.P: ₹1,19,900 M.R.P: ₹1,19,900" [ref=e514] [cursor=pointer]':
+                              - /url: /iPhone-Air-256-GB-Promotion/dp/B0FQFBDQJ1/ref=sr_1_3?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-3
+                              - generic [ref=e515]:
+                                - generic [ref=e516]: ₹1,01,190
+                                - generic [ref=e517]: ₹1,01,190
+                              - generic [ref=e518]: "M.R.P: ₹1,19,900"
+                              - generic [ref=e519]:
+                                - text: "M.R.P:"
+                                - generic [ref=e520]:
+                                  - generic [ref=e521]: ₹1,19,900
+                                  - text: ₹1,19,900
+                            - text: (16% off)
+                          - generic [ref=e525]:
+                            - generic [ref=e526]: Save extra with No Cost EMI
+                            - generic [ref=e527]: Save extra with No Cost EMI
+                        - generic [ref=e530]:
+                          - generic [ref=e532]: FREE delivery Thu, 30 Apr
+                          - generic [ref=e534]: Or fastest delivery Today 4 pm - 8 pm
+                          - generic [ref=e536]: Arrives before Mother's Day
+                        - button "Add to cart" [ref=e550] [cursor=pointer]
+                - listitem [ref=e553]:
+                  - generic [ref=e559]:
+                    - link [ref=e565] [cursor=pointer]:
+                      - /url: /iPhone-Air-256-GB-Promotion/dp/B0FQFTV1NP/ref=sr_1_4?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-4
+                      - img [ref=e567]
+                    - generic [ref=e570]:
+                      - generic [ref=e571]:
+                        - heading "Apple" [level=2] [ref=e574]
+                        - 'link "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Light Gold" [ref=e575] [cursor=pointer]':
+                          - /url: /iPhone-Air-256-GB-Promotion/dp/B0FQFTV1NP/ref=sr_1_4?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-4
+                          - 'heading "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Light Gold" [level=2] [ref=e576]'
+                      - generic [ref=e577]:
+                        - generic [ref=e578]:
+                          - text: "4.2"
+                          - button "4.2 out of 5 stars, rating details" [ref=e580] [cursor=pointer]:
+                            - generic [ref=e582]: 4.2 out of 5 stars
+                          - link "40 ratings" [ref=e584] [cursor=pointer]:
+                            - /url: /iPhone-Air-256-GB-Promotion/dp/B0FQFTV1NP/ref=sr_1_4?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-4#customerReviews
+                            - text: (40)
+                        - generic [ref=e585]: 50+ bought in past month
+                      - generic [ref=e588]:
+                        - generic [ref=e589]:
+                          - generic [ref=e591]:
+                            - generic [ref=e592]: Price, product page
+                            - 'link "₹99,900 M.R.P: ₹1,19,900 M.R.P: ₹1,19,900" [ref=e593] [cursor=pointer]':
+                              - /url: /iPhone-Air-256-GB-Promotion/dp/B0FQFTV1NP/ref=sr_1_4?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-4
+                              - generic [ref=e594]:
+                                - generic [ref=e595]: ₹99,900
+                                - generic [ref=e596]: ₹99,900
+                              - generic [ref=e597]: "M.R.P: ₹1,19,900"
+                              - generic [ref=e598]:
+                                - text: "M.R.P:"
+                                - generic [ref=e599]:
+                                  - generic [ref=e600]: ₹1,19,900
+                                  - text: ₹1,19,900
+                            - text: (17% off)
+                          - generic [ref=e604]:
+                            - generic [ref=e605]: Save extra with No Cost EMI
+                            - generic [ref=e606]: Save extra with No Cost EMI
+                        - generic [ref=e609]:
+                          - generic [ref=e611]: FREE delivery Thu, 30 Apr
+                          - generic [ref=e613]: Or fastest delivery Today 4 pm - 8 pm
+                          - generic [ref=e615]: Arrives before Mother's Day
+                        - button "Add to cart" [ref=e629] [cursor=pointer]
+                - listitem [ref=e632]:
+                  - generic [ref=e638]:
+                    - link [ref=e644] [cursor=pointer]:
+                      - /url: /OnePlus-Snapdragon%C2%AE-Battery-Lifetime-Warranty/dp/B0F5WNYJF8/ref=sr_1_5?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-5
+                      - img [ref=e646]
+                    - generic [ref=e649]:
+                      - generic [ref=e650]:
+                        - heading "OnePlus" [level=2] [ref=e653]
+                        - link "13s | Snapdragon® 8 Elite | Smarter with OnePlus AI | Lifetime Display Warranty | 12GB+512GB | Green Silk" [ref=e654] [cursor=pointer]:
+                          - /url: /OnePlus-Snapdragon%C2%AE-Battery-Lifetime-Warranty/dp/B0F5WNYJF8/ref=sr_1_5?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-5
+                          - heading "13s | Snapdragon® 8 Elite | Smarter with OnePlus AI | Lifetime Display Warranty | 12GB+512GB | Green Silk" [level=2] [ref=e655]
+                      - generic [ref=e656]:
+                        - generic [ref=e657]:
+                          - text: "4.5"
+                          - button "4.5 out of 5 stars, rating details" [ref=e659] [cursor=pointer]:
+                            - generic [ref=e661]: 4.5 out of 5 stars
+                          - link "1,939 ratings" [ref=e663] [cursor=pointer]:
+                            - /url: /OnePlus-Snapdragon%C2%AE-Battery-Lifetime-Warranty/dp/B0F5WNYJF8/ref=sr_1_5?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-5#customerReviews
+                            - text: (1.9K)
+                        - generic [ref=e664]: 100+ bought in past month
+                      - generic [ref=e667]:
+                        - generic [ref=e668]:
+                          - generic [ref=e670]:
+                            - generic [ref=e671]: Price, product page
+                            - 'link "₹57,999 M.R.P: ₹62,999 M.R.P: ₹62,999" [ref=e672] [cursor=pointer]':
+                              - /url: /OnePlus-Snapdragon%C2%AE-Battery-Lifetime-Warranty/dp/B0F5WNYJF8/ref=sr_1_5?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-5
+                              - generic [ref=e673]:
+                                - generic [ref=e674]: ₹57,999
+                                - generic [ref=e675]: ₹57,999
+                              - generic [ref=e676]: "M.R.P: ₹62,999"
+                              - generic [ref=e677]:
+                                - text: "M.R.P:"
+                                - generic [ref=e678]:
+                                  - generic [ref=e679]: ₹62,999
+                                  - text: ₹62,999
+                            - text: (8% off)
+                          - generic [ref=e683]:
+                            - generic [ref=e684]: Save extra with No Cost EMI
+                            - generic [ref=e685]: Save extra with No Cost EMI
+                        - generic [ref=e688]:
+                          - generic [ref=e690]: FREE delivery Fri, 1 May
+                          - generic [ref=e692]: Arrives before Mother's Day
+                        - button "Add to cart" [ref=e706] [cursor=pointer]
+                        - group "colours available" [ref=e708]:
+                          - list [ref=e709]:
+                            - generic [ref=e710]:
+                              - listitem:
+                                - link "Green Silk":
+                                  - /url: /OnePlus-Snapdragon%C2%AE-Battery-Lifetime-Warranty/dp/B0F5WNYJF8/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-5
+                            - generic [ref=e713]:
+                              - listitem:
+                                - link "Black Velvet":
+                                  - /url: /OnePlus-Snapdragon%C2%AE-Battery-Lifetime-Warranty/dp/B0F5WQ1L6N/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-5
+                            - generic [ref=e716]:
+                              - listitem:
+                                - link "Pink Satin":
+                                  - /url: /OnePlus-Snapdragon%C2%AE-Battery-Lifetime-Warranty/dp/B0F5WSDY93/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-5
+                - listitem [ref=e721]:
+                  - generic [ref=e727]:
+                    - link [ref=e733] [cursor=pointer]:
+                      - /url: /OnePlus-Snapdragon%C2%AE-7300mAh-Personalised-Game-Changing/dp/B0FTRYH3XM/ref=sr_1_6?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-6
+                      - img [ref=e735]
+                    - generic [ref=e738]:
+                      - generic [ref=e739]:
+                        - heading "OnePlus" [level=2] [ref=e742]
+                        - link "15 | 12GB+256GB | Ultra Violet | India's First Snapdragon® 8 Elite Gen 5 | 7300mAh Battery | Personalised AI | Game-Changing 165Hz Display | Triple 50MP Camera with 4K 120fps Dolby Vision" [ref=e743] [cursor=pointer]:
+                          - /url: /OnePlus-Snapdragon%C2%AE-7300mAh-Personalised-Game-Changing/dp/B0FTRYH3XM/ref=sr_1_6?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-6
+                          - heading "15 | 12GB+256GB | Ultra Violet | India's First Snapdragon® 8 Elite Gen 5 | 7300mAh Battery | Personalised AI | Game-Changing 165Hz Display | Triple 50MP Camera with 4K 120fps Dolby Vision" [level=2] [ref=e744]
+                      - generic [ref=e745]:
+                        - generic [ref=e746]:
+                          - text: "4.6"
+                          - button "4.6 out of 5 stars, rating details" [ref=e748] [cursor=pointer]:
+                            - generic [ref=e750]: 4.6 out of 5 stars
+                          - link "1,072 ratings" [ref=e752] [cursor=pointer]:
+                            - /url: /OnePlus-Snapdragon%C2%AE-7300mAh-Personalised-Game-Changing/dp/B0FTRYH3XM/ref=sr_1_6?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-6#customerReviews
+                            - text: (1K)
+                        - generic [ref=e753]: 200+ bought in past month
+                      - generic [ref=e756]:
+                        - generic [ref=e757]:
+                          - generic [ref=e759]:
+                            - generic [ref=e760]: Price, product page
+                            - 'link "₹72,999 M.R.P: ₹76,999 M.R.P: ₹76,999" [ref=e761] [cursor=pointer]':
+                              - /url: /OnePlus-Snapdragon%C2%AE-7300mAh-Personalised-Game-Changing/dp/B0FTRYH3XM/ref=sr_1_6?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-6
+                              - generic [ref=e762]:
+                                - generic [ref=e763]: ₹72,999
+                                - generic [ref=e764]: ₹72,999
+                              - generic [ref=e765]: "M.R.P: ₹76,999"
+                              - generic [ref=e766]:
+                                - text: "M.R.P:"
+                                - generic [ref=e767]:
+                                  - generic [ref=e768]: ₹76,999
+                                  - text: ₹76,999
+                            - text: (5% off)
+                          - generic [ref=e772]:
+                            - generic [ref=e773]: Save extra with No Cost EMI
+                            - generic [ref=e774]: Save extra with No Cost EMI
+                        - generic [ref=e777]:
+                          - generic [ref=e779]: FREE delivery Sat, 2 May
+                          - generic [ref=e781]: Arrives before Mother's Day
+                        - button "Add to cart" [ref=e795] [cursor=pointer]
+                        - group "colours available" [ref=e797]:
+                          - list [ref=e798]:
+                            - generic [ref=e799]:
+                              - listitem:
+                                - link "Ultra Violet":
+                                  - /url: /OnePlus-Snapdragon%C2%AE-7300mAh-Personalised-Game-Changing/dp/B0FTRYH3XM/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-6
+                            - generic [ref=e802]:
+                              - listitem:
+                                - link "Sand Storm":
+                                  - /url: /OnePlus-Snapdragon%C2%AE-7300mAh-Personalised-Game-Changing/dp/B0FTRN7L8Q/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-6
+                - listitem [ref=e807]:
+                  - generic [ref=e813]:
+                    - link [ref=e819] [cursor=pointer]:
+                      - /url: /OnePlus-15R-Snapdragon%C2%AE-Personalised-Game-changing/dp/B0FZT1D63F/ref=sr_1_7?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-7
+                      - img [ref=e821]
+                    - generic [ref=e824]:
+                      - generic [ref=e825]:
+                        - heading "OnePlus" [level=2] [ref=e828]
+                        - link "15R - ACE Edition | 12GB+256GB | Electric Violet | World's First Snapdragon® 8 Gen 5 | 7400mAh Battery| Personalised AI | Game-changing 165Hz Display | IP68 IP69 IP66 & IP69K | 4K 120fps video" [ref=e829] [cursor=pointer]:
+                          - /url: /OnePlus-15R-Snapdragon%C2%AE-Personalised-Game-changing/dp/B0FZT1D63F/ref=sr_1_7?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-7
+                          - heading "15R - ACE Edition | 12GB+256GB | Electric Violet | World's First Snapdragon® 8 Gen 5 | 7400mAh Battery| Personalised AI | Game-changing 165Hz Display | IP68 IP69 IP66 & IP69K | 4K 120fps video" [level=2] [ref=e830]
+                      - generic [ref=e831]:
+                        - generic [ref=e832]:
+                          - text: "4.5"
+                          - button "4.5 out of 5 stars, rating details" [ref=e834] [cursor=pointer]:
+                            - generic [ref=e836]: 4.5 out of 5 stars
+                          - link "1,184 ratings" [ref=e838] [cursor=pointer]:
+                            - /url: /OnePlus-15R-Snapdragon%C2%AE-Personalised-Game-changing/dp/B0FZT1D63F/ref=sr_1_7?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-7#customerReviews
+                            - text: (1.1K)
+                        - generic [ref=e839]: 500+ bought in past month
+                      - generic [ref=e842]:
+                        - generic [ref=e843]:
+                          - generic [ref=e845]:
+                            - generic [ref=e846]: Price, product page
+                            - 'link "₹50,499 M.R.P: ₹54,999 M.R.P: ₹54,999" [ref=e847] [cursor=pointer]':
+                              - /url: /OnePlus-15R-Snapdragon%C2%AE-Personalised-Game-changing/dp/B0FZT1D63F/ref=sr_1_7?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-7
+                              - generic [ref=e848]:
+                                - generic [ref=e849]: ₹50,499
+                                - generic [ref=e850]: ₹50,499
+                              - generic [ref=e851]: "M.R.P: ₹54,999"
+                              - generic [ref=e852]:
+                                - text: "M.R.P:"
+                                - generic [ref=e853]:
+                                  - generic [ref=e854]: ₹54,999
+                                  - text: ₹54,999
+                            - text: (8% off)
+                          - generic [ref=e858]:
+                            - generic [ref=e859]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e860]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e863]:
+                          - generic [ref=e865]: FREE delivery Fri, 1 May
+                          - generic [ref=e867]: Or fastest delivery Today 4 pm - 8 pm
+                          - generic [ref=e869]: Arrives before Mother's Day
+                        - button "Add to cart" [ref=e883] [cursor=pointer]
+                        - group "colours available" [ref=e885]:
+                          - list [ref=e886]:
+                            - generic [ref=e887]:
+                              - listitem:
+                                - link "Electric Violet":
+                                  - /url: /OnePlus-15R-Snapdragon%C2%AE-Personalised-Game-changing/dp/B0FZT1D63F/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-7
+                            - generic [ref=e890]:
+                              - listitem:
+                                - link "Charcoal Black":
+                                  - /url: /OnePlus-15R-Snapdragon%C2%AE-Personalised-Game-changing/dp/B0FZSWZZW2/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-7
+                            - generic [ref=e893]:
+                              - listitem:
+                                - link "Mint Breeze":
+                                  - /url: /OnePlus-15R-Snapdragon%C2%AE-Personalised-Game-changing/dp/B0FZT1LXPZ/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-7
+                - listitem [ref=e898]:
+                  - generic [ref=e904]:
+                    - link [ref=e910] [cursor=pointer]:
+                      - /url: /iPhone-17-Pro-Max-Promotion/dp/B0FQF9ZLD7/ref=sr_1_8?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-8
+                      - img [ref=e912]
+                    - generic [ref=e915]:
+                      - generic [ref=e916]:
+                        - heading "Apple" [level=2] [ref=e919]
+                        - 'link "iPhone 17 Pro Max 2 TB: 17.42 cm (6.9″) Display with Promotion, A19 Pro Chip, Best Battery Life in Any iPhone Ever, Pro Fusion Camera System, Center Stage Front Camera; Silver" [ref=e920] [cursor=pointer]':
+                          - /url: /iPhone-17-Pro-Max-Promotion/dp/B0FQF9ZLD7/ref=sr_1_8?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-8
+                          - 'heading "iPhone 17 Pro Max 2 TB: 17.42 cm (6.9″) Display with Promotion, A19 Pro Chip, Best Battery Life in Any iPhone Ever, Pro Fusion Camera System, Center Stage Front Camera; Silver" [level=2] [ref=e921]'
+                      - generic [ref=e923]:
+                        - text: "4.5"
+                        - button "4.5 out of 5 stars, rating details" [ref=e925] [cursor=pointer]:
+                          - generic [ref=e927]: 4.5 out of 5 stars
+                        - link "318 ratings" [ref=e929] [cursor=pointer]:
+                          - /url: /iPhone-17-Pro-Max-Promotion/dp/B0FQF9ZLD7/ref=sr_1_8?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-8#customerReviews
+                          - text: (318)
+                      - generic [ref=e932]:
+                        - generic [ref=e933]:
+                          - generic [ref=e935]:
+                            - generic [ref=e936]: Price, product page
+                            - link "₹2,29,900" [ref=e937] [cursor=pointer]:
+                              - /url: /iPhone-17-Pro-Max-Promotion/dp/B0FQF9ZLD7/ref=sr_1_8?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-8
+                              - generic [ref=e938]:
+                                - generic [ref=e939]: ₹2,29,900
+                                - generic [ref=e940]: ₹2,29,900
+                          - generic [ref=e944]:
+                            - generic [ref=e945]: Save extra with No Cost EMI
+                            - generic [ref=e946]: Save extra with No Cost EMI
+                        - generic [ref=e947]:
+                          - generic [ref=e949]:
+                            - generic [ref=e951]: FREE delivery Sun, 3 May
+                            - generic [ref=e953]: Arrives before Mother's Day
+                          - generic "Only 2 left in stock." [ref=e955]
+                        - button "Add to cart" [ref=e969] [cursor=pointer]
+                        - group "colours available" [ref=e971]:
+                          - list [ref=e972]:
+                            - generic [ref=e973]:
+                              - listitem:
+                                - link "Silver":
+                                  - /url: /iPhone-17-Pro-Max-Promotion/dp/B0FQF9ZLD7/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-8
+                            - generic [ref=e976]:
+                              - listitem:
+                                - link "Cosmic Orange":
+                                  - /url: /iPhone-17-Pro-Max-Promotion/dp/B0FQF331K6/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-8
+                            - generic [ref=e979]:
+                              - listitem:
+                                - link "Deep Blue":
+                                  - /url: /iPhone-17-Pro-Max-Promotion/dp/B0FQFVX9ZZ/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-8
+                - listitem [ref=e984]:
+                  - generic [ref=e990]:
+                    - link [ref=e996] [cursor=pointer]:
+                      - /url: /Samsung-Storage-Privacy-Creative-Snapdragon/dp/B0GL8G49LV/ref=sr_1_9?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-9
+                      - img [ref=e998]
+                    - generic [ref=e1001]:
+                      - generic [ref=e1002]:
+                        - heading "Samsung" [level=2] [ref=e1005]
+                        - link "Galaxy S26 Ultra 5G (Cobalt Violet, 12GB RAM, 256GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [ref=e1006] [cursor=pointer]:
+                          - /url: /Samsung-Storage-Privacy-Creative-Snapdragon/dp/B0GL8G49LV/ref=sr_1_9?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-9
+                          - heading "Galaxy S26 Ultra 5G (Cobalt Violet, 12GB RAM, 256GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [level=2] [ref=e1007]
+                      - generic [ref=e1008]:
+                        - generic [ref=e1009]:
+                          - text: "4.6"
+                          - button "4.6 out of 5 stars, rating details" [ref=e1011] [cursor=pointer]:
+                            - generic [ref=e1013]: 4.6 out of 5 stars
+                          - link "122 ratings" [ref=e1015] [cursor=pointer]:
+                            - /url: /Samsung-Storage-Privacy-Creative-Snapdragon/dp/B0GL8G49LV/ref=sr_1_9?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-9#customerReviews
+                            - text: (122)
+                        - generic [ref=e1016]: 400+ bought in past month
+                      - generic [ref=e1019]:
+                        - generic [ref=e1020]:
+                          - link "Limited time deal" [ref=e1022] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e1025]: Limited time deal
+                          - generic [ref=e1027]:
+                            - generic [ref=e1028]: Price, product page
+                            - 'link "₹1,30,999 M.R.P: ₹1,39,999 M.R.P: ₹1,39,999" [ref=e1029] [cursor=pointer]':
+                              - /url: /Samsung-Storage-Privacy-Creative-Snapdragon/dp/B0GL8G49LV/ref=sr_1_9?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-9
+                              - generic [ref=e1030]:
+                                - generic [ref=e1031]: ₹1,30,999
+                                - generic [ref=e1032]: ₹1,30,999
+                              - generic [ref=e1033]: "M.R.P: ₹1,39,999"
+                              - generic [ref=e1034]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1035]:
+                                  - generic [ref=e1036]: ₹1,39,999
+                                  - text: ₹1,39,999
+                            - text: (6% off)
+                          - generic [ref=e1040]:
+                            - generic [ref=e1041]: Save extra with No Cost EMI
+                            - generic [ref=e1042]: Save extra with No Cost EMI
+                        - generic [ref=e1045]:
+                          - generic [ref=e1047]: FREE delivery Thu, 30 Apr
+                          - generic [ref=e1049]: Or fastest delivery Today 4 pm - 8 pm
+                          - generic [ref=e1051]: Arrives before Mother's Day
+                        - button "Add to cart" [ref=e1065] [cursor=pointer]
+                        - group "colours available" [ref=e1067]:
+                          - list [ref=e1068]:
+                            - generic [ref=e1069]:
+                              - listitem:
+                                - link "Cobalt Violet":
+                                  - /url: /Samsung-Storage-Privacy-Creative-Snapdragon/dp/B0GL8G49LV/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-9
+                            - generic [ref=e1072]:
+                              - listitem:
+                                - link "Black":
+                                  - /url: /Samsung-Storage-Privacy-Creative-Snapdragon/dp/B0GLH1M7SK/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-9
+                            - generic [ref=e1075]:
+                              - listitem:
+                                - link "Sky Blue":
+                                  - /url: /Samsung-Storage-Privacy-Creative-Snapdragon/dp/B0GLH9DPLD/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-9
+                            - generic [ref=e1078]:
+                              - listitem:
+                                - link "White":
+                                  - /url: /Samsung-Storage-Privacy-Creative-Snapdragon/dp/B0GLGYF3RD/ref=cs_sr_dp_4?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-9
+                - listitem [ref=e1083]:
+                  - generic [ref=e1089]:
+                    - link [ref=e1095] [cursor=pointer]:
+                      - /url: /realme-Charging-4000nits-Brightest-Resistance/dp/B0G49VMCZ3/ref=sr_1_10?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-10
+                      - img [ref=e1097]
+                    - generic [ref=e1100]:
+                      - generic [ref=e1101]:
+                        - heading "realme" [level=2] [ref=e1104]
+                        - link "NARZO 90 5G (Victory Gold,8GB+128GB) | 7000mAh Biggest Battery | 60W Fastest Charging | 50MP Front & Rear AI Cameras | 4000nits Brightest Display | AI Assist | IP69 Dust & Water Resistance" [ref=e1105] [cursor=pointer]:
+                          - /url: /realme-Charging-4000nits-Brightest-Resistance/dp/B0G49VMCZ3/ref=sr_1_10?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-10
+                          - heading "NARZO 90 5G (Victory Gold,8GB+128GB) | 7000mAh Biggest Battery | 60W Fastest Charging | 50MP Front & Rear AI Cameras | 4000nits Brightest Display | AI Assist | IP69 Dust & Water Resistance" [level=2] [ref=e1106]
+                      - generic [ref=e1107]:
+                        - generic [ref=e1108]:
+                          - text: "4.2"
+                          - button "4.2 out of 5 stars, rating details" [ref=e1110] [cursor=pointer]:
+                            - generic [ref=e1112]: 4.2 out of 5 stars
+                          - link "670 ratings" [ref=e1114] [cursor=pointer]:
+                            - /url: /realme-Charging-4000nits-Brightest-Resistance/dp/B0G49VMCZ3/ref=sr_1_10?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-10#customerReviews
+                            - text: (670)
+                        - generic [ref=e1115]: 500+ bought in past month
+                      - generic [ref=e1118]:
+                        - generic [ref=e1119]:
+                          - generic [ref=e1121]:
+                            - generic [ref=e1122]: Price, product page
+                            - link "₹19,999" [ref=e1123] [cursor=pointer]:
+                              - /url: /realme-Charging-4000nits-Brightest-Resistance/dp/B0G49VMCZ3/ref=sr_1_10?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-10
+                              - generic [ref=e1124]:
+                                - generic [ref=e1125]: ₹19,999
+                                - generic [ref=e1126]: ₹19,999
+                          - generic [ref=e1130]:
+                            - generic [ref=e1131]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1132]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1135]:
+                          - generic [ref=e1137]: FREE delivery Thu, 30 Apr
+                          - generic [ref=e1139]: Or fastest delivery Today 4 pm - 8 pm
+                          - generic [ref=e1141]: Arrives before Mother's Day
+                        - button "Add to cart" [ref=e1155] [cursor=pointer]
+                        - group "colours available" [ref=e1157]:
+                          - list [ref=e1158]:
+                            - generic [ref=e1159]:
+                              - listitem:
+                                - link "Victory Gold":
+                                  - /url: /realme-Charging-4000nits-Brightest-Resistance/dp/B0G49VMCZ3/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-10
+                            - generic [ref=e1162]:
+                              - listitem:
+                                - link "Carbon Black":
+                                  - /url: /realme-Charging-4000nits-Brightest-Resistance/dp/B0G49YZTTW/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-10
+                            - generic [ref=e1165]:
+                              - listitem:
+                                - link "Flowing Silver":
+                                  - /url: /realme-Charging-4000nits-Brightest-Resistance/dp/B0GKPYRHGX/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-10
+                - listitem [ref=e1170]:
+                  - generic [ref=e1176]:
+                    - link [ref=e1182] [cursor=pointer]:
+                      - /url: /Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DSKMV3ZC/ref=sr_1_11?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-11
+                      - img [ref=e1184]
+                    - generic [ref=e1187]:
+                      - generic [ref=e1188]:
+                        - heading "Samsung" [level=2] [ref=e1191]
+                        - link "Galaxy S25 Ultra 5G AI Smartphone (Titanium Gray, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [ref=e1192] [cursor=pointer]:
+                          - /url: /Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DSKMV3ZC/ref=sr_1_11?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-11
+                          - heading "Galaxy S25 Ultra 5G AI Smartphone (Titanium Gray, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [level=2] [ref=e1193]
+                      - generic [ref=e1194]:
+                        - generic [ref=e1195]:
+                          - text: "4.4"
+                          - button "4.4 out of 5 stars, rating details" [ref=e1197] [cursor=pointer]:
+                            - generic [ref=e1199]: 4.4 out of 5 stars
+                          - link "1,091 ratings" [ref=e1201] [cursor=pointer]:
+                            - /url: /Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DSKMV3ZC/ref=sr_1_11?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-11#customerReviews
+                            - text: (1K)
+                        - generic [ref=e1202]: 50+ bought in past month
+                      - generic [ref=e1205]:
+                        - generic [ref=e1206]:
+                          - generic [ref=e1208]:
+                            - generic [ref=e1209]: Price, product page
+                            - 'link "₹1,18,999 M.R.P: ₹1,29,999 M.R.P: ₹1,29,999" [ref=e1210] [cursor=pointer]':
+                              - /url: /Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DSKMV3ZC/ref=sr_1_11?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-11
+                              - generic [ref=e1211]:
+                                - generic [ref=e1212]: ₹1,18,999
+                                - generic [ref=e1213]: ₹1,18,999
+                              - generic [ref=e1214]: "M.R.P: ₹1,29,999"
+                              - generic [ref=e1215]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1216]:
+                                  - generic [ref=e1217]: ₹1,29,999
+                                  - text: ₹1,29,999
+                            - text: (8% off)
+                          - generic [ref=e1221]:
+                            - generic [ref=e1222]: Save extra with No Cost EMI
+                            - generic [ref=e1223]: Save extra with No Cost EMI
+                        - generic [ref=e1226]:
+                          - generic [ref=e1228]: FREE delivery Thu, 30 Apr
+                          - generic [ref=e1230]: Or fastest delivery Today
+                          - generic [ref=e1232]: Arrives before Mother's Day
+                        - button "Add to cart" [ref=e1246] [cursor=pointer]
+                        - group "colours available" [ref=e1248]:
+                          - list [ref=e1249]:
+                            - generic [ref=e1250]:
+                              - listitem:
+                                - link "Titanium Gray":
+                                  - /url: /Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DSKMV3ZC/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-11
+                            - generic [ref=e1253]:
+                              - listitem:
+                                - link "Titanium Black":
+                                  - /url: /Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DVC6VC7P/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-11
+                            - generic [ref=e1256]:
+                              - listitem:
+                                - link "Titanium Silverblue":
+                                  - /url: /Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DVC72DF8/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-11
+                            - generic [ref=e1259]:
+                              - listitem:
+                                - link "Titanium Whitesilver":
+                                  - /url: /Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DVC6RV6P/ref=cs_sr_dp_4?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-11
+                - listitem [ref=e1264]:
+                  - generic [ref=e1270]:
+                    - link [ref=e1276] [cursor=pointer]:
+                      - /url: /iPhone-Air-512-GB-Promotion/dp/B0FQFH6CV1/ref=sr_1_12?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-12
+                      - img [ref=e1278]
+                    - generic [ref=e1281]:
+                      - generic [ref=e1282]:
+                        - heading "Apple" [level=2] [ref=e1285]
+                        - 'link "iPhone Air 512 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue" [ref=e1286] [cursor=pointer]':
+                          - /url: /iPhone-Air-512-GB-Promotion/dp/B0FQFH6CV1/ref=sr_1_12?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-12
+                          - 'heading "iPhone Air 512 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue" [level=2] [ref=e1287]'
+                      - generic [ref=e1289]:
+                        - text: "3.6"
+                        - button "3.6 out of 5 stars, rating details" [ref=e1291] [cursor=pointer]:
+                          - generic [ref=e1293]: 3.6 out of 5 stars
+                        - link "8 ratings" [ref=e1295] [cursor=pointer]:
+                          - /url: /iPhone-Air-512-GB-Promotion/dp/B0FQFH6CV1/ref=sr_1_12?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-12#customerReviews
+                          - text: (8)
+                      - generic [ref=e1298]:
+                        - generic [ref=e1299]:
+                          - generic [ref=e1301]:
+                            - generic [ref=e1302]: Price, product page
+                            - 'link "₹1,16,990 M.R.P: ₹1,39,900 M.R.P: ₹1,39,900" [ref=e1303] [cursor=pointer]':
+                              - /url: /iPhone-Air-512-GB-Promotion/dp/B0FQFH6CV1/ref=sr_1_12?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-12
+                              - generic [ref=e1304]:
+                                - generic [ref=e1305]: ₹1,16,990
+                                - generic [ref=e1306]: ₹1,16,990
+                              - generic [ref=e1307]: "M.R.P: ₹1,39,900"
+                              - generic [ref=e1308]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1309]:
+                                  - generic [ref=e1310]: ₹1,39,900
+                                  - text: ₹1,39,900
+                            - text: (16% off)
+                          - generic [ref=e1314]:
+                            - generic [ref=e1315]: Save extra with No Cost EMI
+                            - generic [ref=e1316]: Save extra with No Cost EMI
+                        - generic [ref=e1319]:
+                          - generic [ref=e1321]: FREE delivery Thu, 30 Apr
+                          - generic [ref=e1323]: Or fastest delivery Today
+                          - generic [ref=e1325]: Arrives before Mother's Day
+                        - button "Add to cart" [ref=e1339] [cursor=pointer]
+                - listitem [ref=e1342]:
+                  - generic [ref=e1348]:
+                    - link [ref=e1354] [cursor=pointer]:
+                      - /url: /iPhone-Air-512-GB-Promotion/dp/B0FQFJG6WN/ref=sr_1_13?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-13
+                      - img [ref=e1356]
+                    - generic [ref=e1359]:
+                      - generic [ref=e1360]:
+                        - heading "Apple" [level=2] [ref=e1363]
+                        - 'link "iPhone Air 512 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Cloud White" [ref=e1364] [cursor=pointer]':
+                          - /url: /iPhone-Air-512-GB-Promotion/dp/B0FQFJG6WN/ref=sr_1_13?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-13
+                          - 'heading "iPhone Air 512 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Cloud White" [level=2] [ref=e1365]'
+                      - generic [ref=e1367]:
+                        - text: "4.1"
+                        - button "4.1 out of 5 stars, rating details" [ref=e1369] [cursor=pointer]:
+                          - generic [ref=e1371]: 4.1 out of 5 stars
+                        - link "3 ratings" [ref=e1373] [cursor=pointer]:
+                          - /url: /iPhone-Air-512-GB-Promotion/dp/B0FQFJG6WN/ref=sr_1_13?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-13#customerReviews
+                          - text: (3)
+                      - generic [ref=e1376]:
+                        - generic [ref=e1377]:
+                          - generic [ref=e1379]:
+                            - generic [ref=e1380]: Price, product page
+                            - 'link "₹1,21,900 M.R.P: ₹1,39,900 M.R.P: ₹1,39,900" [ref=e1381] [cursor=pointer]':
+                              - /url: /iPhone-Air-512-GB-Promotion/dp/B0FQFJG6WN/ref=sr_1_13?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-13
+                              - generic [ref=e1382]:
+                                - generic [ref=e1383]: ₹1,21,900
+                                - generic [ref=e1384]: ₹1,21,900
+                              - generic [ref=e1385]: "M.R.P: ₹1,39,900"
+                              - generic [ref=e1386]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1387]:
+                                  - generic [ref=e1388]: ₹1,39,900
+                                  - text: ₹1,39,900
+                            - text: (13% off)
+                          - generic [ref=e1392]:
+                            - generic [ref=e1393]: Save extra with No Cost EMI
+                            - generic [ref=e1394]: Save extra with No Cost EMI
+                        - generic [ref=e1397]:
+                          - generic [ref=e1399]: FREE delivery Thu, 30 Apr
+                          - generic [ref=e1401]: Or fastest delivery Tomorrow, 29 Apr
+                          - generic [ref=e1403]: Arrives before Mother's Day
+                        - button "Add to cart" [ref=e1417] [cursor=pointer]
+                - listitem [ref=e1420]:
+                  - generic [ref=e1426]:
+                    - link [ref=e1432] [cursor=pointer]:
+                      - /url: /Glacier-Snapdragon-Segments-Slimmest-Charging/dp/B0G5G7LCJQ/ref=sr_1_14?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-14
+                      - img [ref=e1434]
+                    - generic [ref=e1437]:
+                      - generic [ref=e1438]:
+                        - heading "Redmi" [level=2] [ref=e1441]
+                        - link "Note 15 5G (Glacier Blue, 8GB RAM 128GB Storage) | 108MP OIS Camera | Snapdragon 6 Gen 3 | 17.2cm Tough Curved AMOLED Screen | Segment's Slimmest Phone | 5520mAh Si/C Battery | 45W Fast Charging" [ref=e1442] [cursor=pointer]:
+                          - /url: /Glacier-Snapdragon-Segments-Slimmest-Charging/dp/B0G5G7LCJQ/ref=sr_1_14?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-14
+                          - heading "Note 15 5G (Glacier Blue, 8GB RAM 128GB Storage) | 108MP OIS Camera | Snapdragon 6 Gen 3 | 17.2cm Tough Curved AMOLED Screen | Segment's Slimmest Phone | 5520mAh Si/C Battery | 45W Fast Charging" [level=2] [ref=e1443]
+                      - generic [ref=e1444]:
+                        - generic [ref=e1445]:
+                          - text: "4.2"
+                          - button "4.2 out of 5 stars, rating details" [ref=e1447] [cursor=pointer]:
+                            - generic [ref=e1449]: 4.2 out of 5 stars
+                          - link "597 ratings" [ref=e1451] [cursor=pointer]:
+                            - /url: /Glacier-Snapdragon-Segments-Slimmest-Charging/dp/B0G5G7LCJQ/ref=sr_1_14?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-14#customerReviews
+                            - text: (597)
+                        - generic [ref=e1452]: 500+ bought in past month
+                      - generic [ref=e1455]:
+                        - generic [ref=e1456]:
+                          - generic [ref=e1458]:
+                            - generic [ref=e1459]: Price, product page
+                            - 'link "₹24,999 M.R.P: ₹26,999 M.R.P: ₹26,999" [ref=e1460] [cursor=pointer]':
+                              - /url: /Glacier-Snapdragon-Segments-Slimmest-Charging/dp/B0G5G7LCJQ/ref=sr_1_14?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-14
+                              - generic [ref=e1461]:
+                                - generic [ref=e1462]: ₹24,999
+                                - generic [ref=e1463]: ₹24,999
+                              - generic [ref=e1464]: "M.R.P: ₹26,999"
+                              - generic [ref=e1465]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1466]:
+                                  - generic [ref=e1467]: ₹26,999
+                                  - text: ₹26,999
+                            - text: (7% off)
+                          - generic [ref=e1471]:
+                            - generic [ref=e1472]: 10% Off on select cards
+                            - generic [ref=e1473]: 10% Off on select cards
+                        - generic [ref=e1476]:
+                          - generic [ref=e1478]: FREE delivery Thu, 30 Apr
+                          - generic [ref=e1480]: Or fastest delivery Today 4 pm - 8 pm
+                          - generic [ref=e1482]: Arrives before Mother's Day
+                        - button "Add to cart" [ref=e1496] [cursor=pointer]
+                        - group "colours available" [ref=e1498]:
+                          - list [ref=e1499]:
+                            - generic [ref=e1500]:
+                              - listitem:
+                                - link "Glacier Blue":
+                                  - /url: /Glacier-Snapdragon-Segments-Slimmest-Charging/dp/B0G5G7LCJQ/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-14
+                            - generic [ref=e1503]:
+                              - listitem:
+                                - link "Black":
+                                  - /url: /Glacier-Snapdragon-Segments-Slimmest-Charging/dp/B0G5G25YBQ/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-14
+                            - generic [ref=e1506]:
+                              - listitem:
+                                - link "Mist Purple":
+                                  - /url: /Glacier-Snapdragon-Segments-Slimmest-Charging/dp/B0G5G8ZV1G/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-14
+                - listitem [ref=e1511]:
+                  - generic [ref=e1517]:
+                    - link [ref=e1523] [cursor=pointer]:
+                      - /url: /Reno15-Twilight-Storage-Additional-Exchange/dp/B0G8Y32LJH/ref=sr_1_15?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-15
+                      - img [ref=e1525]
+                    - generic [ref=e1528]:
+                      - generic [ref=e1529]:
+                        - heading "OPPO" [level=2] [ref=e1532]
+                        - link "Reno15 5G (Twilight Blue, 8GB RAM, 256GB Storage) with No Cost EMI/Additional Exchange Offers" [ref=e1533] [cursor=pointer]:
+                          - /url: /Reno15-Twilight-Storage-Additional-Exchange/dp/B0G8Y32LJH/ref=sr_1_15?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-15
+                          - heading "Reno15 5G (Twilight Blue, 8GB RAM, 256GB Storage) with No Cost EMI/Additional Exchange Offers" [level=2] [ref=e1534]
+                      - generic [ref=e1535]:
+                        - generic [ref=e1536]:
+                          - text: "4.4"
+                          - button "4.4 out of 5 stars, rating details" [ref=e1538] [cursor=pointer]:
+                            - generic [ref=e1540]: 4.4 out of 5 stars
+                          - link "169 ratings" [ref=e1542] [cursor=pointer]:
+                            - /url: /Reno15-Twilight-Storage-Additional-Exchange/dp/B0G8Y32LJH/ref=sr_1_15?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-15#customerReviews
+                            - text: (169)
+                        - generic [ref=e1543]: 50+ bought in past month
+                      - generic [ref=e1546]:
+                        - generic [ref=e1547]:
+                          - generic [ref=e1549]:
+                            - generic [ref=e1550]: Price, product page
+                            - 'link "₹45,999 M.R.P: ₹49,999 M.R.P: ₹49,999" [ref=e1551] [cursor=pointer]':
+                              - /url: /Reno15-Twilight-Storage-Additional-Exchange/dp/B0G8Y32LJH/ref=sr_1_15?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-15
+                              - generic [ref=e1552]:
+                                - generic [ref=e1553]: ₹45,999
+                                - generic [ref=e1554]: ₹45,999
+                              - generic [ref=e1555]: "M.R.P: ₹49,999"
+                              - generic [ref=e1556]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1557]:
+                                  - generic [ref=e1558]: ₹49,999
+                                  - text: ₹49,999
+                            - text: (8% off)
+                          - generic [ref=e1562]:
+                            - generic [ref=e1563]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1564]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1567]:
+                          - generic [ref=e1569]: FREE delivery Thu, 30 Apr
+                          - generic [ref=e1571]: Arrives before Mother's Day
+                        - button "Add to cart" [ref=e1585] [cursor=pointer]
+                        - group "colours available" [ref=e1587]:
+                          - list [ref=e1588]:
+                            - generic [ref=e1589]:
+                              - listitem:
+                                - link "Twilight Blue":
+                                  - /url: /Reno15-Twilight-Storage-Additional-Exchange/dp/B0G8Y32LJH/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-15
+                            - generic [ref=e1592]:
+                              - listitem:
+                                - link "Aurora Blue":
+                                  - /url: /Reno15-Twilight-Storage-Additional-Exchange/dp/B0G8XZJ4N5/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-15
+                            - generic [ref=e1595]:
+                              - listitem:
+                                - link "Glacier White":
+                                  - /url: /Reno15-Twilight-Storage-Additional-Exchange/dp/B0G8YNZLS5/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-15
+                - listitem [ref=e1600]:
+                  - generic [ref=e1606]:
+                    - link [ref=e1612] [cursor=pointer]:
+                      - /url: /Samsung-Slimmest-Enhanced-Nightography-Processor/dp/B0F43W6V6J/ref=sr_1_16?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-16
+                      - img [ref=e1614]
+                    - generic [ref=e1617]:
+                      - generic [ref=e1618]:
+                        - heading "Samsung" [level=2] [ref=e1621]
+                        - link "Galaxy M56 5G Mobile (Light Green,8GB RAM,256GB Storage)| Segment Slimmest | Gorilla Glass Victus+| 10 Bit HDR Video| 50MP Camera| AI | Vapour Cooling Chamber| Lag-free Gaming| Without Charger" [ref=e1622] [cursor=pointer]:
+                          - /url: /Samsung-Slimmest-Enhanced-Nightography-Processor/dp/B0F43W6V6J/ref=sr_1_16?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-16
+                          - heading "Galaxy M56 5G Mobile (Light Green,8GB RAM,256GB Storage)| Segment Slimmest | Gorilla Glass Victus+| 10 Bit HDR Video| 50MP Camera| AI | Vapour Cooling Chamber| Lag-free Gaming| Without Charger" [level=2] [ref=e1623]
+                      - generic [ref=e1624]:
+                        - generic [ref=e1625]:
+                          - text: "4.3"
+                          - button "4.3 out of 5 stars, rating details" [ref=e1627] [cursor=pointer]:
+                            - generic [ref=e1629]: 4.3 out of 5 stars
+                          - link "1,396 ratings" [ref=e1631] [cursor=pointer]:
+                            - /url: /Samsung-Slimmest-Enhanced-Nightography-Processor/dp/B0F43W6V6J/ref=sr_1_16?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-16#customerReviews
+                            - text: (1.3K)
+                        - generic [ref=e1632]: 3K+ bought in past month
+                      - generic [ref=e1635]:
+                        - generic [ref=e1636]:
+                          - generic [ref=e1638]:
+                            - generic [ref=e1639]: Price, product page
+                            - 'link "₹24,999 M.R.P: ₹36,999 M.R.P: ₹36,999" [ref=e1640] [cursor=pointer]':
+                              - /url: /Samsung-Slimmest-Enhanced-Nightography-Processor/dp/B0F43W6V6J/ref=sr_1_16?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-16
+                              - generic [ref=e1641]:
+                                - generic [ref=e1642]: ₹24,999
+                                - generic [ref=e1643]: ₹24,999
+                              - generic [ref=e1644]: "M.R.P: ₹36,999"
+                              - generic [ref=e1645]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1646]:
+                                  - generic [ref=e1647]: ₹36,999
+                                  - text: ₹36,999
+                            - text: (32% off)
+                          - generic [ref=e1651]:
+                            - generic [ref=e1652]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1653]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1656]:
+                          - generic [ref=e1658]: FREE delivery Thu, 30 Apr
+                          - generic [ref=e1660]: Or fastest delivery Today 4 pm - 8 pm
+                          - generic [ref=e1662]: Arrives before Mother's Day
+                        - button "Add to cart" [ref=e1676] [cursor=pointer]
+                        - group "colours available" [ref=e1678]:
+                          - list [ref=e1679]:
+                            - generic [ref=e1680]:
+                              - listitem:
+                                - link "Light Green":
+                                  - /url: /Samsung-Slimmest-Enhanced-Nightography-Processor/dp/B0F43W6V6J/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-16
+                            - generic [ref=e1683]:
+                              - listitem:
+                                - link "Black":
+                                  - /url: /Samsung-Slimmest-Enhanced-Nightography-Processor/dp/B0F43YCMSD/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.MyUG4f1-f7KCJBCzt2a_LW1-ZnkPjqTSW-WoGcCHMqSCltZpvNLMzjv2WDT5poao6Xa_uZFRHZYb_rSjrtBicnWFtAcbp2boiw10XSDQFJJvXgcz5W4XVCZOSHLzrNbOzyD4HUrMfRKUWGJkVhqqUE3x3Q-q77x0o8pBeLIN8DRr2JYaBCLgfEssEDzJQYJOgiKgjlTo0aBP89FRBr5I96yyAIfdn1TdoFH6iD_JH5I.t7Su5II1PakLfW-kFhXzhPbY3iJ_yiK6U_JIHvULI8o&dib_tag=se&keywords=iPhone&qid=1777321320&sr=8-16
+          - generic [ref=e1693]:
+            - generic "Related searches in iPhone" [ref=e1694]:
+              - heading "Related searches" [level=2] [ref=e1697]
+            - list [ref=e1699]:
+              - generic [ref=e1700]:
+                - listitem [ref=e1701]:
+                  - link "iphone 11" [ref=e1703] [cursor=pointer]:
+                    - /url: /s?k=iphone+11&ref=rsl_sug_0_0&pd_rd_w=EQVND&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=GK7KWZ87J6B5S9XT0VJP&pd_rd_wg=K7xPP&pd_rd_r=096c7a39-8765-4642-9f6a-d0c0a8c3d211&qid=1777321320
+                    - generic [ref=e1708]: iphone 11
+                - listitem [ref=e1709]:
+                  - link "iphone x" [ref=e1711] [cursor=pointer]:
+                    - /url: /s?k=iphone+x&ref=rsl_sug_0_3&pd_rd_w=EQVND&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=GK7KWZ87J6B5S9XT0VJP&pd_rd_wg=K7xPP&pd_rd_r=096c7a39-8765-4642-9f6a-d0c0a8c3d211&qid=1777321320
+                    - generic [ref=e1716]: iphone x
+              - generic [ref=e1717]:
+                - listitem [ref=e1718]:
+                  - link "iphone 15" [ref=e1720] [cursor=pointer]:
+                    - /url: /s?k=iphone+15&ref=rsl_sug_0_1&pd_rd_w=EQVND&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=GK7KWZ87J6B5S9XT0VJP&pd_rd_wg=K7xPP&pd_rd_r=096c7a39-8765-4642-9f6a-d0c0a8c3d211&qid=1777321320
+                    - generic [ref=e1725]: iphone 15
+                - listitem [ref=e1726]:
+                  - link "iphone 14 pro" [ref=e1728] [cursor=pointer]:
+                    - /url: /s?k=iphone+14+pro&ref=rsl_sug_0_4&pd_rd_w=EQVND&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=GK7KWZ87J6B5S9XT0VJP&pd_rd_wg=K7xPP&pd_rd_r=096c7a39-8765-4642-9f6a-d0c0a8c3d211&qid=1777321320
+                    - generic [ref=e1733]: iphone 14 pro
+              - generic [ref=e1734]:
+                - listitem [ref=e1735]:
+                  - link "iphone 14 pro max" [ref=e1737] [cursor=pointer]:
+                    - /url: /s?k=iphone+14+pro+max&ref=rsl_sug_0_2&pd_rd_w=EQVND&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=GK7KWZ87J6B5S9XT0VJP&pd_rd_wg=K7xPP&pd_rd_r=096c7a39-8765-4642-9f6a-d0c0a8c3d211&qid=1777321320
+                    - generic [ref=e1742]: iphone 14 pro max
+                - listitem [ref=e1743]:
+                  - link "phone" [ref=e1745] [cursor=pointer]:
+                    - /url: /s?k=phone&ref=rsl_sug_0_5&pd_rd_w=EQVND&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=GK7KWZ87J6B5S9XT0VJP&pd_rd_wg=K7xPP&pd_rd_r=096c7a39-8765-4642-9f6a-d0c0a8c3d211&qid=1777321320
+                    - generic [ref=e1750]: phone
+          - navigation "pagination" [ref=e1753]:
+            - list [ref=e1755]:
+              - listitem [ref=e1756]:
+                - button "Previous" [disabled] [ref=e1758]:
+                  - img [ref=e1759]
+                  - text: Previous
+              - listitem [ref=e1761]:
+                - button "Page 1" [ref=e1763]: "1"
+              - listitem [ref=e1764]:
+                - button "Go to page 2" [ref=e1766] [cursor=pointer]: "2"
+              - listitem [ref=e1767]:
+                - button "Go to page 3" [ref=e1769] [cursor=pointer]: "3"
+              - button [disabled] [ref=e1770]:
+                - img [ref=e1771]: ...
+              - button "20" [disabled] [ref=e1773]
+              - listitem [ref=e1774]:
+                - button "Go to next page, page 2" [ref=e1776] [cursor=pointer]:
+                  - text: Next
+                  - img [ref=e1777]
+          - generic [ref=e1784]:
+            - heading "Need help?" [level=2] [ref=e1787]
+            - generic [ref=e1788]:
+              - link "Visit the help section" [ref=e1789] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=201889520
+              - text: or
+              - link "contact us" [ref=e1790] [cursor=pointer]:
+                - /url: /gp/help/customer/contact-us
+        - link "Go back to filtering menu" [ref=e1791] [cursor=pointer]:
+          - /url: "#s-skipLinkTargetForFilterOptions"
+      - dialog "Filters" [ref=e1792]:
+        - generic [ref=e1793]:
+          - link "Skip to main search results" [ref=e1794] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForMainSearchResults"
+          - generic [ref=e1800]:
+            - group [ref=e1801]:
+              - heading "Popular Shopping Ideas" [level=2] [ref=e1802]
+              - list [ref=e1803]:
+                - listitem [ref=e1804]:
+                  - link "Earbuds" [ref=e1806] [cursor=pointer]:
+                    - /url: /s?k=iphone+ear+buds&ref=sr_nr_p_rag_integrated_qb_0
+                - listitem [ref=e1807]:
+                  - link "Iphone 16" [ref=e1809] [cursor=pointer]:
+                    - /url: /s?k=iphone+16&ref=sr_nr_p_rag_integrated_qb_1
+                - listitem [ref=e1810]:
+                  - link "Iphone 15" [ref=e1812] [cursor=pointer]:
+                    - /url: /s?k=iphone+15&ref=sr_nr_p_rag_integrated_qb_2
+                - listitem [ref=e1813]:
+                  - link "Wireless Charger" [ref=e1815] [cursor=pointer]:
+                    - /url: /s?k=iphone+wireless+charger&ref=sr_nr_p_rag_integrated_qb_3
+                - listitem [ref=e1816]:
+                  - button "See more" [ref=e1819] [cursor=pointer]: See more
+            - separator [ref=e1821]
+            - group "Eligible for Free Delivery" [ref=e1822]:
+              - heading "Eligible for Free Delivery" [level=2] [ref=e1823]
+              - list "Eligible for Free Delivery" [ref=e1824]:
+                - listitem "Popular Shopping Ideas" [ref=e1825]:
+                  - link "Apply the filter Free Shipping to narrow results" [ref=e1827] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_free_shipping_eligible%3A205563695031&dc&qid=1777321320&rnid=205563694031&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3A%2BC56G3KCESJ4vW6XWKmZAW%2BvU8yrG98Zze%2Fv3jxKThk
+                    - checkbox [ref=e1830]
+                    - text: Free Shipping
+                    - generic [ref=e1832]: Get FREE Shipping on eligible orders shipped by Amazon
+            - group [ref=e1833]:
+              - generic [ref=e1834]:
+                - generic [ref=e1835]: Price
+                - generic [ref=e1838]:
+                  - generic [ref=e1839]:
+                    - generic [ref=e1840]: ₹21,200
+                    - generic [ref=e1841]: –
+                    - generic [ref=e1842]: ₹123,000+
+                  - generic [ref=e1844]:
+                    - generic:
+                      - slider "Minimum price": "0"
+                    - generic [ref=e1845]:
+                      - slider "Maximum price": "171"
+              - list [ref=e1846]:
+                - listitem [ref=e1847]:
+                  - link "Up to ₹53,000" [ref=e1849] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_36%3A-5300000&dc&qid=1777321320&rnid=1318502031&ref=sr_nr_p_36_1&ds=v1%3AUStEnRNG6KKXWJzFzGHV%2F5d03ullNDmNrd6H8E77Bp4
+                - listitem [ref=e1850]:
+                  - link "₹53,000 - ₹80,000" [ref=e1852] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_36%3A5300000-8000000&dc&qid=1777321320&rnid=1318502031&ref=sr_nr_p_36_2&ds=v1%3A2QzoR%2B0JW2ZsiiJ3teuaS%2Fei5rJiYtUlSAo4BmDThKo
+                - listitem [ref=e1853]:
+                  - link "Over ₹80,000" [ref=e1855] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_36%3A8000000-&dc&qid=1777321320&rnid=1318502031&ref=sr_nr_p_36_3&ds=v1%3A47SnovQXdoHwbzgSidhKPJIvcoCsvbeRAgz9Aa4W36M
+            - group "Brands" [ref=e1856]:
+              - heading "Brands" [level=2] [ref=e1857]
+              - list "Brands" [ref=e1858]:
+                - listitem "Popular Shopping Ideas" [ref=e1859]:
+                  - link "Apply the filter Apple to narrow results" [ref=e1861] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_123%3A110955&dc&qid=1777321320&rnid=91049095031&ref=sr_nr_p_123_1&ds=v1%3AutU2Bg2%2FmRhfMqXiuHKXwaBiaI5Uh4d8cmhIgCfBLuA
+                    - checkbox [ref=e1864]
+                    - text: Apple
+                - listitem "Popular Shopping Ideas" [ref=e1866]:
+                  - link "Apply the filter Samsung to narrow results" [ref=e1868] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_123%3A46655&dc&qid=1777321320&rnid=91049095031&ref=sr_nr_p_123_2&ds=v1%3Agti%2FgAoCeO5x9N5Ra8X8ymyB9zCr8sQtOv028aphnio
+                    - checkbox [ref=e1871]
+                    - text: Samsung
+                - listitem "Popular Shopping Ideas" [ref=e1873]:
+                  - link "Apply the filter OnePlus to narrow results" [ref=e1875] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_123%3A253649&dc&qid=1777321320&rnid=91049095031&ref=sr_nr_p_123_3&ds=v1%3AsYAQ0SATwXPZNbB9DFEzv3DmfEFV0BODe0MlZLswCqE
+                    - checkbox [ref=e1878]
+                    - text: OnePlus
+                - listitem "Popular Shopping Ideas" [ref=e1880]:
+                  - link "Apply the filter iQOO to narrow results" [ref=e1882] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_123%3A646111&dc&qid=1777321320&rnid=91049095031&ref=sr_nr_p_123_4&ds=v1%3AOMXWLvdrDgArIvEqmCpQ%2Frw%2BdLrv5MyqSvWIVEuvgUY
+                    - checkbox [ref=e1885]
+                    - text: iQOO
+            - group "Discount" [ref=e1887]:
+              - heading "Discount" [level=2] [ref=e1888]
+              - list "Discount" [ref=e1889]:
+                - listitem [ref=e1890]:
+                  - link "10% Off or more" [ref=e1892] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_pct-off-with-tax%3A2665399031&dc&qid=1777321320&rnid=2665398031&ref=sr_nr_p_n_pct-off-with-tax_1&ds=v1%3AQORbPnt5SI%2F6rEzViT1az8qVG6Ulor%2FysAwjjKyCJPo
+                - listitem [ref=e1893]:
+                  - generic [ref=e1894]: 25% Off or more
+                - listitem [ref=e1895]:
+                  - generic [ref=e1896]: 35% Off or more
+                - listitem [ref=e1897]:
+                  - generic [ref=e1898]: 50% Off or more
+                - listitem [ref=e1899]:
+                  - generic [ref=e1900]: 60% Off or more
+                - listitem [ref=e1901]:
+                  - generic [ref=e1902]: 70% Off or more
+            - group "Storage Capacity" [ref=e1903]:
+              - heading "Storage Capacity" [level=2] [ref=e1904]
+              - list "Storage Capacity" [ref=e1905]:
+                - listitem "Popular Shopping Ideas" [ref=e1906]:
+                  - link "Apply the filter 128 GB to narrow results" [ref=e1908] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1003492455111%3A81332994031&dc&qid=1777321320&rnid=44349045031&ref=sr_nr_p_n_g-1003492455111_1&ds=v1%3AdF0yAtDBVpxKDUm6rAOnp2kFD1sihKncdTARpfVLGbg
+                    - checkbox [ref=e1911]
+                    - text: 128 GB
+                - listitem "Popular Shopping Ideas" [ref=e1913]:
+                  - link "Apply the filter 256 GB to narrow results" [ref=e1915] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1003492455111%3A81332996031&dc&qid=1777321320&rnid=44349045031&ref=sr_nr_p_n_g-1003492455111_2&ds=v1%3A0E24ZfxgiBb4gji3zfHoWMhMoYaKc4%2FB40c6YwkNP8E
+                    - checkbox [ref=e1918]
+                    - text: 256 GB
+                - listitem "Popular Shopping Ideas" [ref=e1920]:
+                  - link "Apply the filter 512 GB & above to narrow results" [ref=e1922] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1003492455111%3A92070749031&dc&qid=1777321320&rnid=44349045031&ref=sr_nr_p_n_g-1003492455111_3&ds=v1%3AvibGTsqkaJ%2FdeYqoIfzDbpzkU8Jh0G80rJbPh3ZcpiA
+                    - checkbox [ref=e1925]
+                    - text: 512 GB & above
+            - group "Item Condition" [ref=e1927]:
+              - heading "Item Condition" [level=2] [ref=e1928]
+              - list "Item Condition" [ref=e1929]:
+                - listitem "Popular Shopping Ideas" [ref=e1930]:
+                  - link "Apply the filter New to narrow results" [ref=e1932] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_condition-type%3A8609960031&dc&qid=1777321320&rnid=8609959031&ref=sr_nr_p_n_condition-type_1&ds=v1%3AUa4PKqSRpbHK5TlvX8E0Kn9E2RTV9Qy4R4WB%2FcUVhsA
+                    - checkbox [ref=e1935]
+                    - text: New
+            - group "Customer Reviews" [ref=e1937]:
+              - heading "Customer Reviews" [level=2] [ref=e1938]
+              - list "Customer Reviews" [ref=e1939]:
+                - listitem [ref=e1940]:
+                  - link "Apply the filter 4 Stars & Up to narrow results" [ref=e1943] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_72%3A1318476031&dc&qid=1777321320&rnid=1318475031&ref=sr_nr_p_72_1&ds=v1%3ANGZhZegYkhakfhImsNJZvk46aOS7QAxWLkfVohgGc70
+                    - generic [ref=e1945]: 4 Stars
+                    - text: "& Up"
+            - group "Screen Size" [ref=e1946]:
+              - heading "Screen Size" [level=2] [ref=e1947]
+              - list "Screen Size" [ref=e1948]:
+                - listitem "Popular Shopping Ideas" [ref=e1949]:
+                  - link "Apply the filter 15 to 17.9 cm to narrow results" [ref=e1951] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_feature_browse-bin%3A212266964031&dc&qid=1777321320&rnid=212266959031&ref=sr_nr_p_n_feature_browse-bin_1&ds=v1%3A0oa0%2BlnWzk9EXwR%2F%2FW%2Fr1seIdW5fAZ6BsLdRG7p23%2FA
+                    - checkbox [ref=e1954]
+                    - text: 15 to 17.9 cm
+            - group "Cellular Technology" [ref=e1956]:
+              - heading "Cellular Technology" [level=2] [ref=e1957]
+              - list "Cellular Technology" [ref=e1958]:
+                - listitem "Popular Shopping Ideas" [ref=e1959]:
+                  - link "Apply the filter 4G to narrow results" [ref=e1961] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1003469290111%3A33962379031&dc&qid=1777321320&rnid=33962288031&ref=sr_nr_p_n_g-1003469290111_1&ds=v1%3ACaeW9F6S24C%2Bq%2BO4dDA2ncpzPN5NBbYhqC%2B%2BkYIg1Zw
+                    - checkbox [ref=e1964]
+                    - text: 4G
+                - listitem "Popular Shopping Ideas" [ref=e1966]:
+                  - link "Apply the filter 5G to narrow results" [ref=e1968] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1003469290111%3A33962382031&dc&qid=1777321320&rnid=33962288031&ref=sr_nr_p_n_g-1003469290111_2&ds=v1%3Aa0Iwvl5Wqc%2FVbY%2F0P9kRa31Rgpx3Kn56XsK4a9837MI
+                    - checkbox [ref=e1971]
+                    - text: 5G
+            - group "Battery Capacity" [ref=e1973]:
+              - heading "Battery Capacity" [level=2] [ref=e1974]
+              - list "Battery Capacity" [ref=e1975]:
+                - listitem "Popular Shopping Ideas" [ref=e1976]:
+                  - link "Apply the filter Up to 2,999 mAh to narrow results" [ref=e1978] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101015098008111%3A91805328031&dc&qid=1777321320&rnid=91805324031&ref=sr_nr_p_n_g-101015098008111_1&ds=v1%3A1tD%2BL8em8bwiYtl8J%2F8ZeGOlEBLu4%2B3gz6Y9xHKMsOk
+                    - checkbox [ref=e1981]
+                    - text: Up to 2,999 mAh
+                - listitem "Popular Shopping Ideas" [ref=e1983]:
+                  - link "Apply the filter 5,000 to 5,999 mAh to narrow results" [ref=e1985] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101015098008111%3A91805326031&dc&qid=1777321320&rnid=91805324031&ref=sr_nr_p_n_g-101015098008111_2&ds=v1%3AnnzCi5r%2FtPN47MZHGlNjD%2FOHqk3YG%2B%2BZMVIE3VoqhmA
+                    - checkbox [ref=e1988]
+                    - text: 5,000 to 5,999 mAh
+                - listitem "Popular Shopping Ideas" [ref=e1990]:
+                  - link "Apply the filter 6,000 mAh & Above to narrow results" [ref=e1992] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101015098008111%3A92071917031&dc&qid=1777321320&rnid=91805324031&ref=sr_nr_p_n_g-101015098008111_3&ds=v1%3AfLibxI8eVSXA39nxglIhoOdzP5oR0ozjrcoRiMIFKkw
+                    - checkbox [ref=e1995]
+                    - text: 6,000 mAh & Above
+            - group "Operating System" [ref=e1997]:
+              - heading "Operating System" [level=2] [ref=e1998]
+              - list "Operating System" [ref=e1999]:
+                - listitem "Popular Shopping Ideas" [ref=e2000]:
+                  - link "Apply the filter OxygenOS to narrow results" [ref=e2002] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1003517064111%3A51258674031&dc&qid=1777321320&rnid=51258619031&ref=sr_nr_p_n_g-1003517064111_1&ds=v1%3A3bX7ItH495mb67ujB%2FMbcQoC2SE2H%2B2GUzpe317A0eg
+                    - checkbox [ref=e2005]
+                    - text: OxygenOS
+            - group "RAM Size" [ref=e2007]:
+              - heading "RAM Size" [level=2] [ref=e2008]
+              - list "RAM Size" [ref=e2009]:
+                - listitem "Popular Shopping Ideas" [ref=e2010]:
+                  - link "Apply the filter Up to 1.9 GB to narrow results" [ref=e2012] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1003495121111%3A44897294031&dc&qid=1777321320&rnid=44897277031&ref=sr_nr_p_n_g-1003495121111_1&ds=v1%3ARLUq1OKC9HhKshVRdW5Ww1tQUu9NW6%2BksmDLwhQ0o0g
+                    - checkbox [ref=e2015]
+                    - text: Up to 1.9 GB
+                - listitem "Popular Shopping Ideas" [ref=e2017]:
+                  - link "Apply the filter 8 to 9.9 GB to narrow results" [ref=e2019] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1003495121111%3A44897288031&dc&qid=1777321320&rnid=44897277031&ref=sr_nr_p_n_g-1003495121111_2&ds=v1%3A94arTOhGysn3CLhS%2F8HXUQfu9iO%2FiAd3bcMHxlWZfBY
+                    - checkbox [ref=e2022]
+                    - text: 8 to 9.9 GB
+                - listitem "Popular Shopping Ideas" [ref=e2024]:
+                  - link "Apply the filter 10 GB & Above to narrow results" [ref=e2026] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1003495121111%3A44897292031&dc&qid=1777321320&rnid=44897277031&ref=sr_nr_p_n_g-1003495121111_3&ds=v1%3A1SZyv5kTSY7wqHfviBzErlyDQCNopkUmUtm3IexPzCQ
+                    - checkbox [ref=e2029]
+                    - text: 10 GB & Above
+            - group "Mobile Phone Primary Camera Resolution" [ref=e2031]:
+              - heading "Mobile Phone Primary Camera Resolution" [level=2] [ref=e2032]
+              - list "Mobile Phone Primary Camera Resolution" [ref=e2033]:
+                - listitem "Popular Shopping Ideas" [ref=e2034]:
+                  - link "Apply the filter 32 MP & Above to narrow results" [ref=e2036] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_feature_fourteen_browse-bin%3A21329559031&dc&qid=1777321320&rnid=21345983031&ref=sr_nr_p_n_feature_fourteen_browse-bin_1&ds=v1%3AgU%2FBpq%2FLxA%2Bdg8m0w06skH5ESfkw7k%2BhQMnVPJ2%2FtLY
+                    - checkbox [ref=e2039]
+                    - text: 32 MP & Above
+            - group "Camera Resolution" [ref=e2041]:
+              - heading "Camera Resolution" [level=2] [ref=e2042]
+              - list "Camera Resolution" [ref=e2043]:
+                - listitem "Popular Shopping Ideas" [ref=e2044]:
+                  - link "Apply the filter 20 MP & above to narrow results" [ref=e2046] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1004151207091%3A1898707031&dc&qid=1777321320&rnid=1898694031&ref=sr_nr_p_n_g-1004151207091_1&ds=v1%3ADkQdQFU80Jz0pifdBCO4jGmm5V2HZAMPUfCYVgXCtrY
+                    - checkbox [ref=e2049]
+                    - text: 20 MP & above
+            - group "Colour" [ref=e2051]:
+              - heading "Colour" [level=2] [ref=e2052]
+              - list "Colour" [ref=e2053]:
+                - listitem [ref=e2054]:
+                  - generic:
+                    - link "Apply the filter Black to narrow results":
+                      - /url: /s?k=iPhone&rh=p_n_size_two_browse-vebin%3A15563995031&dc&qid=1777321320&rnid=15563994031&ref=sr_nr_p_n_size_two_browse-vebin_1&ds=v1%3AVsWwsiLt%2F7GCpjlccwlqDq8JqjXjn6e8B0tdBJyCWG8
+                - listitem [ref=e2056]:
+                  - generic:
+                    - link "Apply the filter Green to narrow results":
+                      - /url: /s?k=iPhone&rh=p_n_size_two_browse-vebin%3A15564005031&dc&qid=1777321320&rnid=15563994031&ref=sr_nr_p_n_size_two_browse-vebin_2&ds=v1%3A2tSm1ES8dYWlqkm299mF%2Bsg%2FHZB6h4K7kRBiarj%2F4u8
+                - listitem [ref=e2058]:
+                  - generic:
+                    - link "Apply the filter Multicoloured to narrow results":
+                      - /url: /s?k=iPhone&rh=p_n_size_two_browse-vebin%3A15564011031&dc&qid=1777321320&rnid=15563994031&ref=sr_nr_p_n_size_two_browse-vebin_3&ds=v1%3AMnLRiLsiUzVm84AhPw02P7BlG3vZWnA6OpppJFs7Bbo
+                - listitem [ref=e2060]:
+                  - generic:
+                    - link "Apply the filter Pink to narrow results":
+                      - /url: /s?k=iPhone&rh=p_n_size_two_browse-vebin%3A15564001031&dc&qid=1777321320&rnid=15563994031&ref=sr_nr_p_n_size_two_browse-vebin_4&ds=v1%3AWLgFeJbpLmGm1AWf726q1%2FlCmErvc0NwgPQi%2B%2BF0KTA
+            - group "Pay On Delivery" [ref=e2062]:
+              - heading "Pay On Delivery" [level=2] [ref=e2063]
+              - list "Pay On Delivery" [ref=e2064]:
+                - listitem "Popular Shopping Ideas" [ref=e2065]:
+                  - link "Apply the filter Eligible for Pay On Delivery to narrow results" [ref=e2067] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_is_cod_eligible%3A4931671031&dc&qid=1777321320&rnid=4931670031&ref=sr_nr_p_n_is_cod_eligible_1&ds=v1%3AsQGjnkcPlDE9l28R4Hwd2Nmu%2BFqSjm4fGP8A69UyXDE
+                    - checkbox [ref=e2070]
+                    - text: Eligible for Pay On Delivery
+            - group "Availability" [ref=e2072]:
+              - heading "Availability" [level=2] [ref=e2073]
+              - list "Availability" [ref=e2074]:
+                - listitem "Popular Shopping Ideas" [ref=e2075]:
+                  - link "Apply the filter Include Out of Stock to narrow results" [ref=e2077] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_availability%3A1318485031&dc&qid=1777321320&rnid=1318483031&ref=sr_nr_p_n_availability_2&ds=v1%3ANFBA2DR1gFWZ%2F8UndFMR9QvYVNF8qLSJYsgF%2Fiue09M
+                    - checkbox [ref=e2080]
+                    - text: Include Out of Stock
+            - group "Processor Speed" [ref=e2082]:
+              - heading "Processor Speed" [level=2] [ref=e2083]
+              - list "Processor Speed" [ref=e2084]:
+                - listitem "Popular Shopping Ideas" [ref=e2085]:
+                  - link "Apply the filter Less Than 0.99 GHz to narrow results" [ref=e2087] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_feature_nine_browse-bin%3A8561128031&dc&qid=1777321320&rnid=8561123031&ref=sr_nr_p_n_feature_nine_browse-bin_1&ds=v1%3AdH6wEsrwiKJIpWPreoI3w%2FlEbLYunkY4DBKI6RGioxo
+                    - checkbox [ref=e2090]
+                    - text: Less Than 0.99 GHz
+                - listitem "Popular Shopping Ideas" [ref=e2092]:
+                  - link "Apply the filter 2 - 2.4 GHz to narrow results" [ref=e2094] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_feature_nine_browse-bin%3A8561126031&dc&qid=1777321320&rnid=8561123031&ref=sr_nr_p_n_feature_nine_browse-bin_2&ds=v1%3AopiFOwOJCqOfrH9qzcxlCcJd6vv4IODy4xVp45DsezA
+                    - checkbox [ref=e2097]
+                    - text: 2 - 2.4 GHz
+                - listitem "Popular Shopping Ideas" [ref=e2099]:
+                  - link "Apply the filter 2.5 GHz & Above to narrow results" [ref=e2101] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_feature_nine_browse-bin%3A8561127031&dc&qid=1777321320&rnid=8561123031&ref=sr_nr_p_n_feature_nine_browse-bin_3&ds=v1%3AFhTw4MY8PHXojRpmdA0Ix0cjSdjRscvH141vV2D%2BjqE
+                    - checkbox [ref=e2104]
+                    - text: 2.5 GHz & Above
+            - group "Connector Type" [ref=e2106]:
+              - heading "Connector Type" [level=2] [ref=e2107]
+              - list "Connector Type" [ref=e2108]:
+                - listitem "Popular Shopping Ideas" [ref=e2109]:
+                  - link "Apply the filter USB Type C to narrow results" [ref=e2111] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1002085485111%3A27403491031&dc&qid=1777321320&rnid=27403487031&ref=sr_nr_p_n_g-1002085485111_1&ds=v1%3AkKRnXVSR8ZHxPko%2F7UJjay%2BPgudYtJYMLBpzWqu7uqU
+                    - checkbox [ref=e2114]
+                    - text: USB Type C
+            - group "SIM Card Slot Count" [ref=e2116]:
+              - heading "SIM Card Slot Count" [level=2] [ref=e2117]
+              - list "SIM Card Slot Count" [ref=e2118]:
+                - listitem "Popular Shopping Ideas" [ref=e2119]:
+                  - link "Apply the filter Dual SIM to narrow results" [ref=e2121] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1002989427111%3A27179459031&dc&qid=1777321320&rnid=27179439031&ref=sr_nr_p_n_g-1002989427111_1&ds=v1%3AuufDw0YhdMNUjoQ8XOjYlMco9gyCwvHfGrQzXMZ0hdU
+                    - checkbox [ref=e2124]
+                    - text: Dual SIM
+            - group "Video Capture Resolution" [ref=e2126]:
+              - heading "Video Capture Resolution" [level=2] [ref=e2127]
+              - list "Video Capture Resolution" [ref=e2128]:
+                - listitem "Popular Shopping Ideas" [ref=e2129]:
+                  - link "Apply the filter 1080p to narrow results" [ref=e2131] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1003305462111%3A28430295031&dc&qid=1777321320&rnid=28430291031&ref=sr_nr_p_n_g-1003305462111_1&ds=v1%3Aj7Nn72JlT7285goUVgv%2BMVxlfhoAXzCpRFQzYEYFnHc
+                    - checkbox [ref=e2134]
+                    - text: 1080p
+                - listitem "Popular Shopping Ideas" [ref=e2136]:
+                  - link "Apply the filter 4k to narrow results" [ref=e2138] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1003305462111%3A28430294031&dc&qid=1777321320&rnid=28430291031&ref=sr_nr_p_n_g-1003305462111_2&ds=v1%3AfDZLg8FErui5iFEkNlVvLZ3rSoO1iwd%2BFaooHnKHrQ0
+                    - checkbox [ref=e2141]
+                    - text: 4k
+            - group "Display Type" [ref=e2143]:
+              - heading "Display Type" [level=2] [ref=e2144]
+              - list "Display Type" [ref=e2145]:
+                - listitem "Popular Shopping Ideas" [ref=e2146]:
+                  - link "Apply the filter AMOLED to narrow results" [ref=e2148] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101013595158111%3A66009619031&dc&qid=1777321320&rnid=66009617031&ref=sr_nr_p_n_g-101013595158111_1&ds=v1%3AnyTF%2FB%2F4WBGnhhu4IzINr7oe5CJ1Is%2FfKY%2FlmNN%2FHaQ
+                    - checkbox [ref=e2151]
+                    - text: AMOLED
+            - group "Seller" [ref=e2153]:
+              - heading "Seller" [level=2] [ref=e2154]
+              - list "Seller" [ref=e2155]:
+                - listitem "Popular Shopping Ideas" [ref=e2156]:
+                  - link "Apply the filter Darshita Electronics to narrow results" [ref=e2158] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_6%3AA23AODI1X2CEAE&dc&qid=1777321320&rnid=1318474031&ref=sr_nr_p_6_1&ds=v1%3Ar7GVLhCvQ8vQbDn%2FHbnjXh0W%2F6WKu6IEIDd92k2vfnE
+                    - checkbox [ref=e2161]
+                    - text: Darshita Electronics
+                - listitem "Popular Shopping Ideas" [ref=e2163]:
+                  - link "Apply the filter Clicktech Retail Private Ltd to narrow results" [ref=e2165] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_6%3AAJ6SIZC8YQDZX&dc&qid=1777321320&rnid=1318474031&ref=sr_nr_p_6_2&ds=v1%3ASmjCk%2B7PK%2FCQFuh7Bu7huBNG0Ut%2FMFBy9tmQZMcjKXw
+                    - checkbox [ref=e2168]
+                    - text: Clicktech Retail Private Ltd
+                - listitem [ref=e2170]:
+                  - button "See more, Seller" [ref=e2173] [cursor=pointer]: See more
+            - group "Weight" [ref=e2175]:
+              - heading "Weight" [level=2] [ref=e2176]
+              - list "Weight" [ref=e2177]:
+                - listitem "Popular Shopping Ideas" [ref=e2178]:
+                  - link "Apply the filter 142 to 197.9 g to narrow results" [ref=e2180] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1003491669111%3A42659588031&dc&qid=1777321320&rnid=42659587031&ref=sr_nr_p_n_g-1003491669111_1&ds=v1%3ABQ%2FzWCKo4V19RYNJm3HZCye1DxSHicV3GwzGerTprPs
+                    - checkbox [ref=e2183]
+                    - text: 142 to 197.9 g
+                - listitem "Popular Shopping Ideas" [ref=e2185]:
+                  - link "Apply the filter 198 to 254.9 g to narrow results" [ref=e2187] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1003491669111%3A42659589031&dc&qid=1777321320&rnid=42659587031&ref=sr_nr_p_n_g-1003491669111_2&ds=v1%3AVyEp2FOfKHXk5QcHaXuaTtfNIIyFxuzlQC9jtfprp%2Fs
+                    - checkbox [ref=e2190]
+                    - text: 198 to 254.9 g
+            - group "Connectivity" [ref=e2192]:
+              - heading "Connectivity" [level=2] [ref=e2193]
+              - list "Connectivity" [ref=e2194]:
+                - listitem "Popular Shopping Ideas" [ref=e2195]:
+                  - link "Apply the filter Bluetooth to narrow results" [ref=e2197] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1002112230111%3A27363277031&dc&qid=1777321320&rnid=27363274031&ref=sr_nr_p_n_g-1002112230111_1&ds=v1%3A0cURq9ORSLIk8dOmo1LSWBMEOEB9P8%2BUdCdhA5cXtes
+                    - checkbox [ref=e2200]
+                    - text: Bluetooth
+                - listitem "Popular Shopping Ideas" [ref=e2202]:
+                  - link "Apply the filter NFC to narrow results" [ref=e2204] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1002112230111%3A27363279031&dc&qid=1777321320&rnid=27363274031&ref=sr_nr_p_n_g-1002112230111_2&ds=v1%3AkCWvcF9fLOvMPnOBRbgkgV0zgm1v08hAFVAYozGw1cM
+                    - checkbox [ref=e2207]
+                    - text: NFC
+                - listitem "Popular Shopping Ideas" [ref=e2209]:
+                  - link "Apply the filter USB to narrow results" [ref=e2211] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1002112230111%3A27363276031&dc&qid=1777321320&rnid=27363274031&ref=sr_nr_p_n_g-1002112230111_3&ds=v1%3ARzBJWFi%2F1ihEgHyEmcwRH2O1XjDObHANkNYSnpQddyc
+                    - checkbox [ref=e2214]
+                    - text: USB
+                - listitem "Popular Shopping Ideas" [ref=e2216]:
+                  - link "Apply the filter Wi-Fi to narrow results" [ref=e2218] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1002112230111%3A27363278031&dc&qid=1777321320&rnid=27363274031&ref=sr_nr_p_n_g-1002112230111_4&ds=v1%3A2jMfH98IEcgmSLSoJ%2F5xH9vGRaoU5TGQnEyyNaXPf6g
+                    - checkbox [ref=e2221]
+                    - text: Wi-Fi
+            - group "Display Resolution" [ref=e2223]:
+              - heading "Display Resolution" [level=2] [ref=e2224]
+              - list "Display Resolution" [ref=e2225]:
+                - listitem "Popular Shopping Ideas" [ref=e2226]:
+                  - link "Apply the filter 2340 x 1080 to narrow results" [ref=e2228] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1002090229111%3A27345192031&dc&qid=1777321320&rnid=27345181031&ref=sr_nr_p_n_g-1002090229111_1&ds=v1%3A6uPqejGkvGCXx5RHbzvzOMRGm%2F8KWTEShN52GrOQGK8
+                    - checkbox [ref=e2231]
+                    - text: 2340 x 1080
+            - group "Rear Camera Photo Sensor Resolution" [ref=e2233]:
+              - heading "Rear Camera Photo Sensor Resolution" [level=2] [ref=e2234]
+              - list "Rear Camera Photo Sensor Resolution" [ref=e2235]:
+                - listitem "Popular Shopping Ideas" [ref=e2236]:
+                  - link "Apply the filter Up to 9.9 MP to narrow results" [ref=e2238] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1003477899111%3A42253779031&dc&qid=1777321320&rnid=42253749031&ref=sr_nr_p_n_g-1003477899111_1&ds=v1%3A1pJnY%2B4BzDXK6q9qIB64qAy4ho4BTYGGwYXtDr5hjac
+                    - checkbox [ref=e2241]
+                    - text: Up to 9.9 MP
+                - listitem "Popular Shopping Ideas" [ref=e2243]:
+                  - link "Apply the filter 16 MP & Above to narrow results" [ref=e2245] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1003477899111%3A42253778031&dc&qid=1777321320&rnid=42253749031&ref=sr_nr_p_n_g-1003477899111_2&ds=v1%3Ar3XBEIjFLfxKzEtko%2B8lVR8iYzRyACkMpvcT7DYne78
+                    - checkbox [ref=e2248]
+                    - text: 16 MP & Above
+            - group "Battery Life" [ref=e2250]:
+              - heading "Battery Life" [level=2] [ref=e2251]
+              - list "Battery Life" [ref=e2252]:
+                - listitem "Popular Shopping Ideas" [ref=e2253]:
+                  - link "Apply the filter 13 to 18.9 h to narrow results" [ref=e2255] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1003486052111%3A42062132031&dc&qid=1777321320&rnid=42062008031&ref=sr_nr_p_n_g-1003486052111_1&ds=v1%3AfJBja0zPhn3dEHk7uop8zHhsBM%2B62wE%2FeVcrI6LZuWA
+                    - checkbox [ref=e2258]
+                    - text: 13 to 18.9 h
+                - listitem "Popular Shopping Ideas" [ref=e2260]:
+                  - link "Apply the filter 19 h & above to narrow results" [ref=e2262] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1003486052111%3A42062130031&dc&qid=1777321320&rnid=42062008031&ref=sr_nr_p_n_g-1003486052111_2&ds=v1%3AMmn3vj36rdZvvBKHiTdEs%2FN57HrMT2kgHhNQlGK0VpQ
+                    - checkbox [ref=e2265]
+                    - text: 19 h & above
+            - group "Display Refresh Rate in Hertz" [ref=e2267]:
+              - heading "Display Refresh Rate in Hertz" [level=2] [ref=e2268]
+              - list "Display Refresh Rate in Hertz" [ref=e2269]:
+                - listitem "Popular Shopping Ideas" [ref=e2270]:
+                  - link "Apply the filter 120 to narrow results" [ref=e2272] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101017397158111%3A214852071031&dc&qid=1777321320&rnid=214852064031&ref=sr_nr_p_n_g-101017397158111_1&ds=v1%3A8TfCztkv6%2BLIMFzH3PcwR25kkzS8uRiwMdq3JfIilV8
+                    - checkbox [ref=e2275]
+                    - text: "120"
+                - listitem "Popular Shopping Ideas" [ref=e2277]:
+                  - link "Apply the filter 144 to narrow results" [ref=e2279] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101017397158111%3A214852068031&dc&qid=1777321320&rnid=214852064031&ref=sr_nr_p_n_g-101017397158111_2&ds=v1%3Ap3ANdW08OoOFDR4Ijggio0ABZCRDXsCvGGkTi0Javko
+                    - checkbox [ref=e2282]
+                    - text: "144"
+            - group "Included Components" [ref=e2284]:
+              - heading "Included Components" [level=2] [ref=e2285]
+              - list "Included Components" [ref=e2286]:
+                - listitem "Popular Shopping Ideas" [ref=e2287]:
+                  - link "Apply the filter Phone Case to narrow results" [ref=e2289] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101013594324111%3A66008623031&dc&qid=1777321320&rnid=66008593031&ref=sr_nr_p_n_g-101013594324111_1&ds=v1%3AE7HfskQ47k4jFq%2B5rsCT6gwuybNOXFEKC2zG%2FtdLwZU
+                    - checkbox [ref=e2292]
+                    - text: Phone Case
+                - listitem "Popular Shopping Ideas" [ref=e2294]:
+                  - link "Apply the filter Power Adapter to narrow results" [ref=e2296] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101013594324111%3A66008624031&dc&qid=1777321320&rnid=66008593031&ref=sr_nr_p_n_g-101013594324111_2&ds=v1%3AjlLMP79OwL9%2FX6ctneC6m%2BPuajiXUvJ10VxagOa5E%2Bs
+                    - checkbox [ref=e2299]
+                    - text: Power Adapter
+                - listitem "Popular Shopping Ideas" [ref=e2301]:
+                  - link "Apply the filter SIM Tray Ejector to narrow results" [ref=e2303] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101013594324111%3A66008617031&dc&qid=1777321320&rnid=66008593031&ref=sr_nr_p_n_g-101013594324111_3&ds=v1%3AXwIdLhtr2mtCXfyyrYayoIEQqcK3AYqosUGlD2Fvhv4
+                    - checkbox [ref=e2306]
+                    - text: SIM Tray Ejector
+                - listitem "Popular Shopping Ideas" [ref=e2308]:
+                  - link "Apply the filter Screen Protector to narrow results" [ref=e2310] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101013594324111%3A66008622031&dc&qid=1777321320&rnid=66008593031&ref=sr_nr_p_n_g-101013594324111_4&ds=v1%3AYWJhMsf5t25vKYmtUro8XEA3PnzNtZZ3yA%2BbIE9B0S8
+                    - checkbox [ref=e2313]
+                    - text: Screen Protector
+                - listitem "Popular Shopping Ideas" [ref=e2315]:
+                  - link "Apply the filter USB Cable to narrow results" [ref=e2317] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101013594324111%3A66008618031&dc&qid=1777321320&rnid=66008593031&ref=sr_nr_p_n_g-101013594324111_5&ds=v1%3AB3O%2FC6tpu2Ck7Z%2FMVAYsckn%2Fhh%2FuF9OUd%2BE9vVvJyLI
+                    - checkbox [ref=e2320]
+                    - text: USB Cable
+                - listitem "Popular Shopping Ideas" [ref=e2322]:
+                  - link "Apply the filter Quick Start Guide to narrow results" [ref=e2324] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101013594324111%3A213480632031&dc&qid=1777321320&rnid=66008593031&ref=sr_nr_p_n_g-101013594324111_6&ds=v1%3AUYMcfX62V6nF4phj1G4gd%2BS3sCFdx1P4J3iVm%2FJ48m4
+                    - checkbox [ref=e2327]
+                    - text: Quick Start Guide
+            - group "Input" [ref=e2329]:
+              - heading "Input" [level=2] [ref=e2330]
+              - list "Input" [ref=e2331]:
+                - listitem "Popular Shopping Ideas" [ref=e2332]:
+                  - link "Apply the filter Touchscreen to narrow results" [ref=e2334] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1002097072111%3A27362061031&dc&qid=1777321320&rnid=27362059031&ref=sr_nr_p_n_g-1002097072111_1&ds=v1%3AE%2FUNN3LdLn%2FubBQU0O%2FHLZZYQX0B%2FG0G16h2w6o1x80
+                    - checkbox [ref=e2337]
+                    - text: Touchscreen
+            - group "Wireless Network Technology" [ref=e2339]:
+              - heading "Wireless Network Technology" [level=2] [ref=e2340]
+              - list "Wireless Network Technology" [ref=e2341]:
+                - listitem "Popular Shopping Ideas" [ref=e2342]:
+                  - link "Apply the filter GSM to narrow results" [ref=e2344] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101015498571111%3A100436155031&dc&qid=1777321320&rnid=100436133031&ref=sr_nr_p_n_g-101015498571111_1&ds=v1%3AwhUHUymtRSqrr2%2BCJ8OYQj%2B3ujQfZpNVOyU4xMR1dRA
+                    - checkbox [ref=e2347]
+                    - text: GSM
+                - listitem "Popular Shopping Ideas" [ref=e2349]:
+                  - link "Apply the filter LTE to narrow results" [ref=e2351] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101015498571111%3A100436153031&dc&qid=1777321320&rnid=100436133031&ref=sr_nr_p_n_g-101015498571111_2&ds=v1%3At2sd6zXCCU58QTJdziagw9ORD8Oaurzo4UZrbHRvkRI
+                    - checkbox [ref=e2354]
+                    - text: LTE
+                - listitem "Popular Shopping Ideas" [ref=e2356]:
+                  - link "Apply the filter Bluetooth to narrow results" [ref=e2358] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101015498571111%3A207962825031&dc&qid=1777321320&rnid=100436133031&ref=sr_nr_p_n_g-101015498571111_3&ds=v1%3AERL1aJv9X8Gk1ZWPnYvaQcNoAmEiHDUUzCNku381DvM
+                    - checkbox [ref=e2361]
+                    - text: Bluetooth
+                - listitem "Popular Shopping Ideas" [ref=e2363]:
+                  - link "Apply the filter Wi-Fi to narrow results" [ref=e2365] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101015498571111%3A100436151031&dc&qid=1777321320&rnid=100436133031&ref=sr_nr_p_n_g-101015498571111_4&ds=v1%3AtIz3N7HEQYSiSumR880mjhu9G6NLh01C5k9VFv9Pa9E
+                    - checkbox [ref=e2368]
+                    - text: Wi-Fi
+                - listitem "Popular Shopping Ideas" [ref=e2370]:
+                  - link "Apply the filter Infrared to narrow results" [ref=e2372] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101015498571111%3A207962826031&dc&qid=1777321320&rnid=100436133031&ref=sr_nr_p_n_g-101015498571111_5&ds=v1%3Acbohzxr8dnqkSHRNKvdjMvZKIcD7UgVhkNGwCYT19u8
+                    - checkbox [ref=e2375]
+                    - text: Infrared
+                - listitem "Popular Shopping Ideas" [ref=e2377]:
+                  - link "Apply the filter NFC to narrow results" [ref=e2379] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101015498571111%3A207962824031&dc&qid=1777321320&rnid=100436133031&ref=sr_nr_p_n_g-101015498571111_6&ds=v1%3ALix4e7zCyec6axBTy9%2BJFvTgiq%2Fwry4muMZFY67b7hc
+                    - checkbox [ref=e2382]
+                    - text: NFC
+            - group "Flash" [ref=e2384]:
+              - heading "Flash" [level=2] [ref=e2385]
+              - list "Flash" [ref=e2386]:
+                - listitem "Popular Shopping Ideas" [ref=e2387]:
+                  - link "Apply the filter LED to narrow results" [ref=e2389] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101015500208111%3A100427321031&dc&qid=1777321320&rnid=100427311031&ref=sr_nr_p_n_g-101015500208111_1&ds=v1%3AEgjE%2Bmz%2FWQA5YKwTbETJ76SuC8UOth0keXaKIfmyZ2Q
+                    - checkbox [ref=e2392]
+                    - text: LED
+            - group "Security Feature" [ref=e2394]:
+              - heading "Security Feature" [level=2] [ref=e2395]
+              - list "Security Feature" [ref=e2396]:
+                - listitem "Popular Shopping Ideas" [ref=e2397]:
+                  - link "Apply the filter Fingerprint Recognition to narrow results" [ref=e2399] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1002085472111%3A27355812031&dc&qid=1777321320&rnid=27355796031&ref=sr_nr_p_n_g-1002085472111_1&ds=v1%3Avt%2FPp6%2B25aDcO7f%2BRnG6beTreEQHrKmHYhotaJSpok0
+                    - checkbox [ref=e2402]
+                    - text: Fingerprint Recognition
+            - group "Front Camera Resolution" [ref=e2404]:
+              - heading "Front Camera Resolution" [level=2] [ref=e2405]
+              - list "Front Camera Resolution" [ref=e2406]:
+                - listitem "Popular Shopping Ideas" [ref=e2407]:
+                  - link "Apply the filter 13.0 MP & above to narrow results" [ref=e2409] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1003565058111%3A61505197031&dc&qid=1777321320&rnid=61505195031&ref=sr_nr_p_n_g-1003565058111_1&ds=v1%3A8SZaCO8KQyg1WDcIQ%2B3CXImjZ9rv3%2BmYcj7A62QgPiQ
+                    - checkbox [ref=e2412]
+                    - text: 13.0 MP & above
+            - group "Battery Type" [ref=e2414]:
+              - heading "Battery Type" [level=2] [ref=e2415]
+              - list "Battery Type" [ref=e2416]:
+                - listitem "Popular Shopping Ideas" [ref=e2417]:
+                  - link "Apply the filter Lithium-Ion to narrow results" [ref=e2419] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101015500034111%3A100427319031&dc&qid=1777321320&rnid=100427310031&ref=sr_nr_p_n_g-101015500034111_1&ds=v1%3A8BVdOmOznIlbojPsQsbIwehr%2Fh%2FaHE0emi%2FomkIQ%2Fko
+                    - checkbox [ref=e2422]
+                    - text: Lithium-Ion
+            - group "Sim Card Size" [ref=e2424]:
+              - heading "Sim Card Size" [level=2] [ref=e2425]
+              - list "Sim Card Size" [ref=e2426]:
+                - listitem "Popular Shopping Ideas" [ref=e2427]:
+                  - link "Apply the filter Nano to narrow results" [ref=e2429] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-1002989370111%3A27179455031&dc&qid=1777321320&rnid=27179438031&ref=sr_nr_p_n_g-1002989370111_1&ds=v1%3A0EgAslXUdQymkRonqyrJa91mbKeXegQ1WI7i2Hrib9E
+                    - checkbox [ref=e2432]
+                    - text: Nano
+            - group "Supported Satellite Navigation System" [ref=e2434]:
+              - heading "Supported Satellite Navigation System" [level=2] [ref=e2435]
+              - list "Supported Satellite Navigation System" [ref=e2436]:
+                - listitem "Popular Shopping Ideas" [ref=e2437]:
+                  - link "Apply the filter BeiDou to narrow results" [ref=e2439] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101015498432111%3A100424900031&dc&qid=1777321320&rnid=100424895031&ref=sr_nr_p_n_g-101015498432111_1&ds=v1%3Azgo96a%2B8jJxS%2BV8VPrYb97ubcvEul8zlBSkfR0110lM
+                    - checkbox [ref=e2442]
+                    - text: BeiDou
+                - listitem "Popular Shopping Ideas" [ref=e2444]:
+                  - link "Apply the filter GLONASS to narrow results" [ref=e2446] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101015498432111%3A100424903031&dc&qid=1777321320&rnid=100424895031&ref=sr_nr_p_n_g-101015498432111_2&ds=v1%3A7hlvo51S2Pe62%2FSAqiDN4YIotUUkGuZkK3J3e6Q4Y10
+                    - checkbox [ref=e2449]
+                    - text: GLONASS
+                - listitem "Popular Shopping Ideas" [ref=e2451]:
+                  - link "Apply the filter GPS to narrow results" [ref=e2453] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101015498432111%3A100424905031&dc&qid=1777321320&rnid=100424895031&ref=sr_nr_p_n_g-101015498432111_3&ds=v1%3AG7Ba7HNBlG5Ft%2BFcZP%2FzvqfJdVlo9Zxd9ASl8x%2BmL5A
+                    - checkbox [ref=e2456]
+                    - text: GPS
+                - listitem "Popular Shopping Ideas" [ref=e2458]:
+                  - link "Apply the filter Galileo to narrow results" [ref=e2460] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101015498432111%3A100424904031&dc&qid=1777321320&rnid=100424895031&ref=sr_nr_p_n_g-101015498432111_4&ds=v1%3A2UzNnBGK3KRZN2Tz31KIVr13wKsI6xQ35DonQSQR1Qc
+                    - checkbox [ref=e2463]
+                    - text: Galileo
+            - group "Aspect Ratio" [ref=e2465]:
+              - heading "Aspect Ratio" [level=2] [ref=e2466]
+              - list "Aspect Ratio" [ref=e2467]:
+                - listitem "Popular Shopping Ideas" [ref=e2468]:
+                  - link "Apply the filter 16:9 to narrow results" [ref=e2470] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101015688486111%3A204879948031&dc&qid=1777321320&rnid=204879945031&ref=sr_nr_p_n_g-101015688486111_1&ds=v1%3AK7A4UtTA%2FvXH7iHvmzPTcTdoOixrsCi4uONcQ3w1voc
+                    - checkbox [ref=e2473]
+                    - text: 16:9
+            - group "GPS Navigation" [ref=e2475]:
+              - heading "GPS Navigation" [level=2] [ref=e2476]
+              - list "GPS Navigation" [ref=e2477]:
+                - listitem "Popular Shopping Ideas" [ref=e2478]:
+                  - link "Apply the filter False to narrow results" [ref=e2480] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101015364874111%3A96329644031&dc&qid=1777321320&rnid=96329629031&ref=sr_nr_p_n_g-101015364874111_1&ds=v1%3A%2FvtLvuJq3xEVAenwGBiNk1pWxprYddU3AZSGuG97wPw
+                    - checkbox [ref=e2483]
+                    - text: "False"
+                - listitem "Popular Shopping Ideas" [ref=e2485]:
+                  - link "Apply the filter True to narrow results" [ref=e2487] [cursor=pointer]:
+                    - /url: /s?k=iPhone&rh=p_n_g-101015364874111%3A96329643031&dc&qid=1777321320&rnid=96329629031&ref=sr_nr_p_n_g-101015364874111_2&ds=v1%3AW4bjTqpQuIXPyMI9elFHdSD%2FvmQITy05Vm8jQlSespM
+                    - checkbox [ref=e2490]
+                    - text: "True"
+  - complementary "Your recently viewed items and featured recommendations"
+  - generic [ref=e2492]:
+    - button "Back to top" [ref=e2493] [cursor=pointer]:
+      - generic [ref=e2494]: Back to top
+    - generic [ref=e2495]:
+      - generic [ref=e2496]:
+        - heading "Get to Know Us" [level=6] [ref=e2497]
+        - list [ref=e2498]:
+          - listitem [ref=e2499]:
+            - link "About Amazon" [ref=e2500] [cursor=pointer]:
+              - /url: https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e2501]:
+            - link "Careers" [ref=e2502] [cursor=pointer]:
+              - /url: https://amazon.jobs
+          - listitem [ref=e2503]:
+            - link "Press Releases" [ref=e2504] [cursor=pointer]:
+              - /url: https://press.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e2505]:
+            - link "Amazon Science" [ref=e2506] [cursor=pointer]:
+              - /url: https://www.amazon.science
+      - generic [ref=e2508]:
+        - heading "Connect with Us" [level=6] [ref=e2509]
+        - list [ref=e2510]:
+          - listitem [ref=e2511]:
+            - link "Facebook" [ref=e2512] [cursor=pointer]:
+              - /url: https://www.facebook.com/AmazonIN
+          - listitem [ref=e2513]:
+            - link "Twitter" [ref=e2514] [cursor=pointer]:
+              - /url: https://x.com/AmazonIN
+          - listitem [ref=e2515]:
+            - link "Instagram" [ref=e2516] [cursor=pointer]:
+              - /url: https://www.instagram.com/amazondotin
+      - generic [ref=e2518]:
+        - heading "Make Money with Us" [level=6] [ref=e2519]
+        - list [ref=e2520]:
+          - listitem [ref=e2521]:
+            - link "Sell on Amazon" [ref=e2522] [cursor=pointer]:
+              - /url: /b/?node=2838698031&ld=AZINSOANavDesktopFooter_C&ref_=nav_footer_sell_C
+          - listitem [ref=e2523]:
+            - link "Sell under Amazon Accelerator" [ref=e2524] [cursor=pointer]:
+              - /url: https://accelerator.amazon.in/?ref_=map_1_b2b_GW_FT
+          - listitem [ref=e2525]:
+            - link "Protect and Build Your Brand" [ref=e2526] [cursor=pointer]:
+              - /url: https://brandservices.amazon.in/?ref=AOINABRLGNRFOOT&ld=AOINABRLGNRFOOT
+          - listitem [ref=e2527]:
+            - link "Amazon Global Selling" [ref=e2528] [cursor=pointer]:
+              - /url: https://sell.amazon.in/grow-your-business/amazon-global-selling.html?ld=AZIN_Footer_V1&ref=AZIN_Footer_V1
+          - listitem [ref=e2529]:
+            - link "Supply to Amazon" [ref=e2530] [cursor=pointer]:
+              - /url: https://supply.amazon.com/?ref_=footer_sta&lang=en-IN
+          - listitem [ref=e2531]:
+            - link "Become an Affiliate" [ref=e2532] [cursor=pointer]:
+              - /url: https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&utm_medium=footer&utm_source=GW&ref_=footer_assoc
+          - listitem [ref=e2533]:
+            - link "Fulfilment by Amazon" [ref=e2534] [cursor=pointer]:
+              - /url: https://services.amazon.in/services/fulfilment-by-amazon/benefits.html/ref=az_footer_fba?ld=AWRGINFBAfooter
+          - listitem [ref=e2535]:
+            - link "Advertise Your Products" [ref=e2536] [cursor=pointer]:
+              - /url: https://advertising.amazon.in/?ref=Amz.in
+          - listitem [ref=e2537]:
+            - link "Amazon Pay on Merchants" [ref=e2538] [cursor=pointer]:
+              - /url: https://www.amazonpay.in/merchant
+      - generic [ref=e2540]:
+        - heading "Let Us Help You" [level=6] [ref=e2541]
+        - list [ref=e2542]:
+          - listitem [ref=e2543]:
+            - link "Your Account" [ref=e2544] [cursor=pointer]:
+              - /url: /gp/css/homepage.html?ref_=footer_ya
+          - listitem [ref=e2545]:
+            - link "Returns Centre" [ref=e2546] [cursor=pointer]:
+              - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+          - listitem [ref=e2547]:
+            - link "Recalls and Product Safety Alerts" [ref=e2548] [cursor=pointer]:
+              - /url: https://www.amazon.in/your-product-safety-alerts?ref_=footer_bsx_ypsa
+          - listitem [ref=e2549]:
+            - link "100% Purchase Protection" [ref=e2550] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=201083470&ref_=footer_swc
+          - listitem [ref=e2551]:
+            - link "Amazon App Download" [ref=e2552] [cursor=pointer]:
+              - /url: /gp/browse.html?node=6967393031&ref_=footer_mobapp
+          - listitem [ref=e2553]:
+            - link "Help" [ref=e2554] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=footer_gw_m_b_he
+    - generic [ref=e2556]:
+      - link "Amazon India Home" [ref=e2559] [cursor=pointer]:
+        - /url: /ref=footer_logo
+      - generic [ref=e2562]:
+        - generic [ref=e2563]:
+          - link "Choose a language for shopping. Current selection is English." [ref=e2564] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+            - generic [ref=e2566]: English
+          - button "Expand to Change Language or Country" [ref=e2567] [cursor=pointer]
+        - button "Choose a country/region for shopping. The current selection is India." [ref=e2568] [cursor=pointer]:
+          - generic [ref=e2570]: India
+    - generic "More on Amazon" [ref=e2571]:
+      - generic "More on Amazon" [ref=e2572]:
+        - list [ref=e2573]:
+          - listitem [ref=e2574]:
+            - link "AbeBooks Books, art & collectibles" [ref=e2575] [cursor=pointer]:
+              - /url: https://www.abebooks.com/
+              - heading "AbeBooks" [level=5] [ref=e2576]
+              - generic [ref=e2577]:
+                - text: Books, art
+                - text: "& collectibles"
+          - listitem [ref=e2578]
+          - listitem [ref=e2579]:
+            - link "Amazon Web Services Scalable Cloud Computing Services" [ref=e2580] [cursor=pointer]:
+              - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=IN_amazonfooter
+              - heading "Amazon Web Services" [level=5] [ref=e2581]
+              - generic [ref=e2582]:
+                - text: Scalable Cloud
+                - text: Computing Services
+          - listitem [ref=e2583]
+          - listitem [ref=e2584]:
+            - link "Audible Download Audio Books" [ref=e2585] [cursor=pointer]:
+              - /url: https://www.audible.in/
+              - heading "Audible" [level=5] [ref=e2586]
+              - generic [ref=e2587]:
+                - text: Download
+                - text: Audio Books
+          - listitem [ref=e2588]
+          - listitem [ref=e2589]:
+            - link "IMDb Movies, TV & Celebrities" [ref=e2590] [cursor=pointer]:
+              - /url: https://www.imdb.com/
+              - heading "IMDb" [level=5] [ref=e2591]
+              - generic [ref=e2592]:
+                - text: Movies, TV
+                - text: "& Celebrities"
+        - list [ref=e2593]:
+          - listitem [ref=e2594]:
+            - link "Shopbop Designer Fashion Brands" [ref=e2595] [cursor=pointer]:
+              - /url: https://www.shopbop.com/
+              - heading "Shopbop" [level=5] [ref=e2596]
+              - generic [ref=e2597]:
+                - text: Designer
+                - text: Fashion Brands
+          - listitem [ref=e2598]
+          - listitem [ref=e2599]:
+            - link "Amazon Business Everything For Your Business" [ref=e2600] [cursor=pointer]:
+              - /url: /business?ref=footer_aingw
+              - heading "Amazon Business" [level=5] [ref=e2601]
+              - generic [ref=e2602]:
+                - text: Everything For
+                - text: Your Business
+          - listitem [ref=e2603]
+          - listitem [ref=e2604]:
+            - link "Amazon Prime Music 100 million songs, ad-free Over 15 million podcast episodes" [ref=e2605] [cursor=pointer]:
+              - /url: /music/prime?ref=footer_apm
+              - heading "Amazon Prime Music" [level=5] [ref=e2606]
+              - generic [ref=e2607]:
+                - text: 100 million songs, ad-free
+                - text: Over 15 million podcast episodes
+          - listitem [ref=e2608]
+          - listitem [ref=e2609]
+    - generic [ref=e2610]:
+      - list [ref=e2611]:
+        - listitem [ref=e2612]:
+          - link "Conditions of Use & Sale" [ref=e2613] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=200545940&ref_=footer_cou
+        - listitem [ref=e2614]:
+          - link "Privacy Notice" [ref=e2615] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=200534380&ref_=footer_privacy
+        - listitem [ref=e2616]:
+          - link "Interest-Based Ads" [ref=e2617] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=202075050&ref_=footer_iba
+      - generic [ref=e2618]: © 1996-2026, Amazon.com, Inc. or its affiliates
+  - iframe [ref=e2620]:
+    - iframe [ref=f4e2]:
+      - generic [active]:
+        - img [ref=f5e1]
+        - img [ref=f5e2]
+        - img [ref=f5e3]
+        - img [ref=f5e4]
+        - img [ref=f5e5]
+```
