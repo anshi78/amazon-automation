@@ -137,3 +137,15 @@ Tests will execute on **LambdaTest cloud browsers** with:
 
 ---
 
+
+## ⭐ Submission
+
+* GitHub Repository: https://github.com/anshi78/amazon-automation
+* Includes:
+
+  * Source code
+  * Parallel execution
+  * README documentation
+  * (Optional) LambdaTest integration
+
+
