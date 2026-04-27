@@ -17,8 +17,8 @@ module.exports = defineConfig({
           build: 'Amazon Automation',
           name: 'Parallel Execution',
 
-          user: "anshikarastogi058",
-          accessKey: "LT_k73N03fVFczqvVrp6tMMa9zsXmVqoaZ9fUVR33xoPs1rkly",
+          user: process.env.LT_USERNAME,
+          accessKey: process.env.LT_ACCESS_KEY,   
 
           network: true,
           video: true,
